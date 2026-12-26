@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Dual-Guardian Reversible Gold and Silver Pendant Concept (IP-MERCH-01)</title>
+  <desc>Original Studio Creation (Clean Room). Commercial merchandise design and manufacturing tolerance specification for the Mingwang and Qingwen reversible medallion pendant. Traditional folklore prototypes remain public heritage and are not claimed as exclusive IP.</desc>
+  <defs>
+    <linearGradient id="goldCoin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCE3A2"/>
+      <stop offset="35%" stop-color="#E0AF5B"/>
+      <stop offset="72%" stop-color="#C68E3B"/>
+      <stop offset="100%" stop-color="#8C5E20"/>
+    </linearGradient>
+    <linearGradient id="goldField" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#134C5E"/>
+      <stop offset="100%" stop-color="#0A2835"/>
+    </linearGradient>
+    <linearGradient id="jadeField" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F6355"/>
+      <stop offset="100%" stop-color="#0E3029"/>
+    </linearGradient>
+    <linearGradient id="silverMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F9FA"/>
+      <stop offset="50%" stop-color="#CFD7DC"/>
+      <stop offset="100%" stop-color="#8D99A2"/>
+    </linearGradient>
+    <pattern id="jewelGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22313F" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Studio Drafting Slate Background -->
+  <rect width="1600" height="900" fill="#131C24"/>
+  <rect x="0" y="90" width="1600" height="758" fill="url(#jewelGrid)"/>
+
+  <!-- Header -->
+  <rect width="1600" height="90" fill="#0B131A"/>
+  <rect x="0" y="86" width="1600" height="4" fill="url(#goldCoin)"/>
+  <text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="bold" fill="#F8F3E8">DERIVATIVE MERCHANDISE CONCEPT // REVERSIBLE GUARDIAN MEDALLION PENDANT</text>
+  <text x="36" y="68" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#9BD8D3">SKU SERIES: HC-JW-01 | 18K GOLD / AU999 / 925 STERLING SILVER | MICRO-FILIGREE &amp; COLD ENAMEL SPEC</text>
+  <rect x="1376" y="22" width="192" height="44" rx="6" fill="#132632" stroke="#E0AF5B" stroke-width="1.5"/>
+  <text x="1472" y="50" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="bold" fill="#FCE3A2">ID: IP-MERCH-01</text>
+
+  <!-- ==================== FRONT FACE: MINGWANG SIDE (x=310) ==================== -->
+  <g transform="translate(310, 455)">
+    <text x="0" y="-278" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#FCE3A2">OBVERSE (SIDE A): MINGWANG LANTERN OPTICS</text>
+    <!-- Bail Loop -->
+    <rect x="-24" y="-242" width="48" height="72" rx="18" fill="none" stroke="url(#goldCoin)" stroke-width="14"/>
+    <circle cx="0" cy="-174" r="14" fill="url(#goldCoin)" stroke="#5E3D12" stroke-width="2"/>
+    <!-- Outer Bezel Ring -->
+    <circle cx="0" cy="0" r="172" fill="url(#goldCoin)" stroke="#6B4716" stroke-width="3"/>
+    <!-- Bead-Milled Rim -->
+    <circle cx="0" cy="0" r="154" fill="none" stroke="#FFF1C2" stroke-width="4" stroke-dasharray="4,10" stroke-linecap="round"/>
+    <!-- Recessed Cyan Cold-Enamel Field -->
+    <circle cx="0" cy="0" r="138" fill="url(#goldField)" stroke="#E0AF5B" stroke-width="3"/>
+    <!-- Sighting Compass Rays -->
+    <g stroke="#2EC4B6" stroke-width="2" opacity="0.6">
+      <line x1="-116" y1="0" x2="116" y2="0"/>
+      <line x1="0" y1="-116" x2="0" y2="116"/>
+      <circle cx="0" cy="0" r="96" fill="none" stroke-dasharray="8,6"/>
+    </g>
+    <!-- Raised Gold Filigree Hexagonal Lantern -->
+    <polygon points="0,-84 62,-44 62,44 0,84 -62,44 -62,-44" fill="#0E4D64" stroke="url(#goldCoin)" stroke-width="10"/>
+    <polygon points="0,-58 40,-30 40,30 0,58 -40,30 -40,-30" fill="#2EC4B6" fill-opacity="0.72" stroke="#FCE3A2" stroke-width="3"/>
+    <polygon points="0,-32 10,-10 32,0 10,10 0,32 -10,10 -32,0 -10,-10" fill="#FFF4D1"/>
+    <!-- Wave Filigree Arcs at Base -->
+    <path d="M -98 86 Q -50 56 0 86 T 98 86" fill="none" stroke="url(#goldCoin)" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Dimension Callout Lines -->
+    <line x1="-172" y1="210" x2="172" y2="210" stroke="#7CEEE2" stroke-width="1.8"/>
+    <line x1="-172" y1="184" x2="-172" y2="224" stroke="#7CEEE2" stroke-width="1.5"/>
+    <line x1="172" y1="184" x2="172" y2="224" stroke="#7CEEE2" stroke-width="1.5"/>
+    <rect x="-86" y="196" width="172" height="28" rx="4" fill="#0B131A" stroke="#7CEEE2"/>
+    <text x="0" y="215" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#7CEEE2">DIA 28.0 +/- 0.15 mm</text>
+  </g>
+
+  <!-- ==================== REVERSE FACE: QINGWEN SIDE (x=820) ==================== -->
+  <g transform="translate(820, 455)">
+    <text x="0" y="-278" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#A6DDD3">REVERSE (SIDE B): QINGWEN ACOUSTIC SHELL</text>
+    <!-- Bail Loop (Silver Edition Preview Option) -->
+    <rect x="-24" y="-242" width="48" height="72" rx="18" fill="none" stroke="url(#goldCoin)" stroke-width="14"/>
+    <circle cx="0" cy="-174" r="14" fill="url(#goldCoin)" stroke="#5E3D12" stroke-width="2"/>
+    <!-- Outer Bezel Ring -->
+    <circle cx="0" cy="0" r="172" fill="url(#goldCoin)" stroke="#6B4716" stroke-width="3"/>
+    <circle cx="0" cy="0" r="154" fill="none" stroke="#FFF1C2" stroke-width="4" stroke-dasharray="4,10" stroke-linecap="round"/>
+    <!-- Recessed Coastal Jade Enamel Field -->
+    <circle cx="0" cy="0" r="138" fill="url(#jadeField)" stroke="#E0AF5B" stroke-width="3"/>
+    <!-- Concentric Echo Wave Reliefs -->
+    <circle cx="0" cy="-8" r="108" fill="none" stroke="#4DB6AC" stroke-width="2.5" stroke-dasharray="10,6"/>
+    <circle cx="0" cy="-8" r="82" fill="none" stroke="#E0AF5B" stroke-width="2"/>
+    <!-- Sculpted Spiral Acoustic Shell Relief -->
+    <circle cx="0" cy="-14" r="56" fill="url(#goldCoin)" stroke="#4C300E" stroke-width="3"/>
+    <path d="M 0 -14 m -4 0 a 4 4 0 1 0 8 0 a 13 13 0 1 0 -26 0 a 23 23 0 1 0 46 0 a 34 34 0 1 0 -68 0" fill="none" stroke="#133D35" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 0 -14 m -4 0 a 4 4 0 1 0 8 0 a 13 13 0 1 0 -26 0 a 23 23 0 1 0 46 0" fill="none" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Miniature Tide Bell Below Spiral -->
+    <path d="M -20 90 Q -18 54 0 50 Q 18 54 20 90 Z" fill="url(#goldCoin)" stroke="#4C300E" stroke-width="2"/>
+    <circle cx="0" cy="94" r="5" fill="#4DB6AC"/>
+    <!-- Micro-Engraved Serial Mark -->
+    <text x="0" y="122" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#FCE3A2">AU750 | NO. 001/500</text>
+
+    <text x="0" y="216" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#A6DDD3">RELIEF DEPTH: 0.45 mm | ENAMEL: ROHS FREE</text>
+  </g>
+
+  <!-- ==================== RIGHT TECHNICAL PROFILE & QC PANEL ==================== -->
+  <rect x="1115" y="124" width="445" height="690" rx="10" fill="#182530" stroke="#364C5E" stroke-width="2"/>
+  <text x="1142" y="162" font-family="DejaVu Sans, sans-serif" font-size="15.5" font-weight="bold" fill="#FCE3A2">SECTION PROFILE &amp; TOLERANCE SPEC</text>
+
+  <!-- Side Cross-Section Diagram -->
+  <rect x="1142" y="180" width="392" height="196" rx="8" fill="#0F1820" stroke="#2D4252"/>
+  <g transform="translate(1248, 286) scale(0.82)">
+    <!-- Vertical side profile of medallion -->
+    <rect x="-14" y="-76" width="28" height="152" rx="6" fill="url(#goldCoin)" stroke="#FFF1C2" stroke-width="1.5"/>
+    <rect x="-14" y="-48" width="5" height="96" fill="#2EC4B6"/>
+    <rect x="9" y="-48" width="5" height="96" fill="#4DB6AC"/>
+    <!-- Bail profile -->
+    <ellipse cx="0" cy="-94" rx="10" ry="18" fill="none" stroke="url(#goldCoin)" stroke-width="5"/>
+    <!-- Dimension Callouts -->
+    <line x1="-14" y1="90" x2="14" y2="90" stroke="#7CEEE2" stroke-width="1.5"/>
+    <text x="24" y="94" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#7CEEE2">2.4 mm RIM</text>
+    <line x1="28" y1="-94" x2="72" y2="-94" stroke="#FCE3A2" stroke-width="1.2"/>
+    <text x="78" y="-90" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#FCE3A2">BAIL: 5.2 x 3.4 mm</text>
+    <line x1="28" y1="0" x2="72" y2="0" stroke="#A6DDD3" stroke-width="1.2"/>
+    <text x="78" y="4" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#A6DDD3">FILIGREE >= 0.65 mm</text>
+    <line x1="28" y1="42" x2="72" y2="42" stroke="#DFB17E" stroke-width="1.2"/>
+    <text x="78" y="46" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#DFB17E">ENAMEL 0.40 mm</text>
+  </g>
+
+  <!-- Material Edition Swatches -->
+  <text x="1142" y="410" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#E6EEF2">APPROVED ALLOY EDITIONS</text>
+  <g transform="translate(1142, 426)" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#CFD9E0">
+    <circle cx="16" cy="16" r="14" fill="url(#goldCoin)" stroke="#FFF0C4"/>
+    <text x="42" y="14" font-weight="bold" fill="#FCE3A2">Au999 Pure Gold Collector Edition</text>
+    <text x="42" y="30" font-size="12">Target Weight: 8.2 g (+/- 0.25 g) | Hard-Gold Electroforming</text>
+
+    <circle cx="16" cy="64" r="14" fill="#D4A359" stroke="#FFF0C4"/>
+    <text x="42" y="62" font-weight="bold" fill="#FCE3A2">18K Gold (Au750) Retail Edition</text>
+    <text x="42" y="78" font-size="12">Target Weight: 6.8 g (+/- 0.20 g) | Lost-Wax CNC Casting</text>
+
+    <circle cx="16" cy="112" r="14" fill="url(#silverMetal)" stroke="#FFFFFF"/>
+    <text x="42" y="110" font-weight="bold" fill="#E6EEF2">925 Sterling Silver Accessible Edition</text>
+    <text x="42" y="126" font-size="12">Target Weight: 5.4 g (+/- 0.20 g) | Rhodium Anti-Tarnish</text>
+  </g>
+
+  <!-- QC Acceptance Gates -->
+  <text x="1142" y="592" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#E6EEF2">QC &amp; LICENSING COMPLIANCE GATES</text>
+  <rect x="1142" y="606" width="392" height="184" rx="8" fill="#0F1820" stroke="#2D4252"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#C2D0D9">
+    <text x="1158" y="632">1. Min filigree rib >= 0.65 mm to prevent casting voids.</text>
+    <text x="1158" y="656">2. Jump-ring solder pull test >= 25 N without fracture.</text>
+    <text x="1158" y="680">3. Nickel/lead/cadmium release meets EN 1811 / GB 28480.</text>
+    <text x="1158" y="704">4. Cold-enamel surface flush within +/- 0.08 mm of bezel.</text>
+    <text x="1158" y="728">5. Hallmarking + laser edition serial + NFC provenance card.</text>
+    <text x="1158" y="752">6. Pre-production golden sample sign-off required by licensor.</text>
+    <text x="1158" y="776" fill="#FCE3A2">7. Packaging carries mandatory public heritage notice.</text>
+  </g>
+
+  <!-- Compliance Footer -->
+  <rect x="0" y="848" width="1600" height="52" fill="#080F14"/>
+  <text x="28" y="879" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#9BD8D3">Authorization: Original Studio Creation (Clean Room) | Commercial Jewelry Derivative License Spec</text>
+  <text x="1572" y="879" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#FCE3A2">Public Heritage Notice: Traditional maritime folklore prototypes and religious site names remain public heritage and are not claimed as exclusive IP.</text>
+</svg>

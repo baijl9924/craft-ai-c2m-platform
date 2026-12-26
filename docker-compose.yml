@@ -1,0 +1,29 @@
+services:
+  platform:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: craft-ai-c2m-platform:1.0.0
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      CRAFT_PLATFORM_ROOT: /app
+      CRAFT_DB_PATH: /app/data/craft_platform.db
+    volumes:
+      - craft_platform_data:/app/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=3)",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  craft_platform_data:

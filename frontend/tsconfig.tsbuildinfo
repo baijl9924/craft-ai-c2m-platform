@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/ui.tsx","./src/views/EnterpriseView.tsx","./src/views/GrowthView.tsx","./src/views/IpStudioView.tsx","./src/views/ManufacturabilityView.tsx","./src/views/OrdersView.tsx","./src/views/PatternsView.tsx","./src/views/WorkstationView.tsx"],"version":"5.9.3"}

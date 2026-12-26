@@ -1,0 +1,55 @@
+# Anonymized Workshop & Equipment Capability Profiles
+# Maintainable by non-programmers: update machine envelopes, resolution limits,
+# or tooling availability when onboarding a new factory or studio.
+# All workshop names and identifiers are 100% synthetic and anonymized.
+
+version: "1.0"
+
+studios:
+  studio_gold_alpha:
+    studio_id: "studio_gold_alpha"
+    display_name: "Harbor Gold Atelier (Anonymized Pilot Studio A)"
+    industry_cluster: "gold_jewelry"
+    region_code: "COASTAL-CLUSTER-NORTH"
+    capabilities:
+      wax_printer_min_feature_mm: 0.15
+      wax_printer_build_volume_mm: [120, 120, 100]
+      max_casting_flask_mm: 95.0
+      cnc_axes: 4
+      laser_welder_available: true
+      centrifugal_vacuum_caster: true
+      micro_pave_setting_station: true
+      supported_alloys: ["24k_gold", "18k_gold", "14k_gold", "925_silver"]
+      max_batch_grams: 1200
+
+  studio_gold_micro:
+    studio_id: "studio_gold_micro"
+    display_name: "Heritage Chasing Bench (Anonymized Micro Studio A2)"
+    industry_cluster: "gold_jewelry"
+    region_code: "COASTAL-CLUSTER-NORTH"
+    capabilities:
+      wax_printer_min_feature_mm: 0.25
+      wax_printer_build_volume_mm: [90, 90, 80]
+      max_casting_flask_mm: 75.0
+      cnc_axes: 3
+      laser_welder_available: false
+      centrifugal_vacuum_caster: true
+      micro_pave_setting_station: false
+      supported_alloys: ["24k_gold", "18k_gold", "925_silver"]
+      max_batch_grams: 450
+
+  workshop_hardwood_beta:
+    studio_id: "workshop_hardwood_beta"
+    display_name: "Southern Timber Craft Workshop (Anonymized Pilot Studio B)"
+    industry_cluster: "hardwood_furniture"
+    region_code: "COASTAL-CLUSTER-SOUTH"
+    capabilities:
+      cnc_axes: 3
+      cnc_bed_mm: [2400, 1300, 220]
+      kiln_max_length_mm: 2600.0
+      kiln_target_emc_pct_min: 8.0
+      kiln_target_emc_pct_max: 12.0
+      lacquer_humidity_curing_room: true
+      master_hand_carver_available: true
+      supported_finishes: ["natural_raw_lacquer", "tung_oil_wax", "shellac_barrier", "pu_matte_seal", "water_based_poly"]
+      max_panel_thickness_mm: 120.0

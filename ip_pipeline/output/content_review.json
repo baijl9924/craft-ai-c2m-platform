@@ -1,0 +1,45 @@
+{
+  "episode_id": "HC-EP01-PILOT",
+  "gate_version": "1.0.0",
+  "verdict": "PASS",
+  "review_gate": "passed",
+  "approved_for_render": true,
+  "folklore_non_exclusivity_verified": true,
+  "original_character_artwork_verified": true,
+  "zero_unverified_real_person_likeness": true,
+  "reviewer_note": "Automated compliance gate verified non-exclusive public heritage notice, AI-assisted synthetic disclosure label, and clean-room studio provenance.",
+  "watermark_label": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+  "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+  "checks": [
+    {
+      "check_id": "CR-01",
+      "name": "Zero Exclusive Public-Heritage Claim",
+      "passed": true,
+      "details": "Mandatory public-heritage non-exclusivity notice verified across script, storyboard, and asset manifest."
+    },
+    {
+      "check_id": "CR-02",
+      "name": "Synthetic Media & AI Authenticity Disclosure",
+      "passed": true,
+      "details": "All 6 scenes carry active visual watermark 'AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP' and disclosure metadata."
+    },
+    {
+      "check_id": "CR-03",
+      "name": "Brand-Free & Zero Real PII Check",
+      "passed": true,
+      "details": "Zero third-party commercial brand names, real personal emails, or phone numbers detected."
+    },
+    {
+      "check_id": "CR-04",
+      "name": "Clean-Room Asset Provenance & Integrity",
+      "passed": true,
+      "details": "Verified 6 original studio assets with valid SHA-256 digests."
+    },
+    {
+      "check_id": "CR-05",
+      "name": "Broadcast Media Spec Compliance",
+      "passed": true,
+      "details": "Resolution 1280x720 at 24 fps, total duration 21.0s."
+    }
+  ]
+}

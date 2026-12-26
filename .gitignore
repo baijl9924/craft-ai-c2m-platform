@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/craft_platform.db
+*.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local verification / audit scratch outputs
+audit/
+compliance_scan.txt
+.DS_Store

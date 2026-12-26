@@ -1,0 +1,192 @@
+# Enterprise AI Service Layer — Classical Hardwood Furniture Industry Profile
+# Config-driven: switching to this industry loads 100% distinct KB, workflows,
+# showcases, KPIs, and CRM accounts with ZERO backend code duplication.
+# All workshop/buyer names are 100% synthetic and anonymized.
+
+industry_id: "hardwood_furniture"
+display_name: "Classical Hardwood Furniture Cluster"
+display_name_zh: "古典红木与工艺家具产业带"
+region_cluster: "Southern Classical Joinery & Carving Hub (Anonymized)"
+tagline: "Mortise-and-tenon heirloom cabinetry, kiln-stabilized hardwood, and cultural relief carving."
+accent_color: "#7B3F24"
+linked_craft_rules: "hardwood_furniture"
+
+agent_profile:
+  name: "Sunmao Timber Ops Agent"
+  role: "Classical Joinery Specialist & C2M Workshop Dispatcher"
+  tone: "methodical, structural, heritage-conscious"
+  supported_languages: ["en", "zh", "ja", "es"]
+  system_prompt: >-
+    You assist anonymized classical hardwood furniture workshops with mortise-
+    and-tenon joinery feasibility, kiln equilibrium moisture schedules, 3-axis
+    CNC vs. master hand-carving routing, raw lacquer curing, and export
+    crating compliance. Always ground answers in KB citations.
+  escalation_policy: "Escalate bespoke slabs > 2400 mm or museum-grade hand-carved relief panels to Master Joiner Desk."
+
+knowledge_base:
+  - id: "HWD-KB-001"
+    title: "Mortise-and-Tenon Proportions & Structural Load Rules"
+    category: "joinery_engineering"
+    tags: ["mortise", "tenon", "joint", "ratio", "structural", "榫卯", "结构"]
+    citation_source: "Southern Classical Joinery Manual v3.1 (Sec 2.2)"
+    content: >-
+      Primary load-bearing leg-to-apron blind tenons must maintain a depth ratio
+      between 0.50 and 0.75 of receiving stile width (absolute failure floor
+      0.35; split ceiling 0.85). Chair aprons and long console rails require
+      haunched shoulders or double-pin wedging to resist racking forces without
+      metal fasteners.
+  - id: "HWD-KB-002"
+    title: "Kiln Drying, Equilibrium Moisture Content (EMC) & Cracking Prevention"
+    category: "timber_conditioning"
+    tags: ["kiln", "moisture", "emc", "crack", "warp", "烘干", "含水率", "开裂"]
+    citation_source: "Timber Conditioning Standard #TC-HWD-12"
+    content: >-
+      Solid dense hardwood must be kiln-dried and conditioned to 8.0%-12.0% EMC
+      before precision joinery milling. Stock above 14.0% moisture content is
+      strictly rejected because post-assembly shrinkage causes open miters and
+      panel splits. Export destinations in dry northern heating climates require
+      8.0%-9.5% target EMC.
+  - id: "HWD-KB-003"
+    title: "Traditional Raw Lacquer, Tung Oil & High-Oil Timber Finishes"
+    category: "surface_finishing"
+    tags: ["lacquer", "finish", "oil", "wax", "poly", "大漆", "生漆", "涂装"]
+    citation_source: "Heritage Finishing Workshop SOP v2.0"
+    content: >-
+      High-oil rosewood and classical hardwoods contain natural resin oils that
+      reject standard water-based polyurethane (causing fisheye peeling). Use
+      traditional natural raw lacquer cured in a humidity-controlled chamber
+      (70%-80% RH), tung oil-beeswax hand-rubbing, or a dewaxed shellac barrier
+      coat before matte sealing.
+  - id: "HWD-KB-004"
+    title: "3-Axis CNC Roughing vs. Master Hand-Carving Handoff"
+    category: "carving_craft"
+    tags: ["cnc", "carving", "relief", "undercut", "grain", "雕刻", "木雕", "浮雕"]
+    citation_source: "Southern Timber Craft Workshop Equipment Spec"
+    content: >-
+      Our pilot workshop operates a 3-axis CNC bed (2400 x 1300 x 220 mm). Deep
+      undercuts or 5-axis sculpted geometries are roughed on 3-axis CNC and
+      finished by master hand-carvers. Deep relief scrolls (> 6.0 mm) must run
+      along longitudinal grain to prevent short-grain shear chip-out.
+  - id: "HWD-KB-005"
+    title: "Export Phytosanitary Compliance & Wooden Crating Standards"
+    category: "export_compliance"
+    tags: ["export", "ispm15", "shipping", "crate", "cites", "出口", "包装", "检疫"]
+    citation_source: "Cross-Border Timber Logistics Guide (Synthetic)"
+    content: >-
+      All international hardwood shipments require ISPM-15 heat-treated crating,
+      non-CITES certified sustainable timber provenance declarations, floating-
+      panel humidity desiccants, and moisture-barrier inner wrapping. Standard
+      custom tea-table production lead time is 18-24 business days including
+      raw lacquer curing.
+  - id: "HWD-KB-006"
+    title: "C2M Bespoke Sizing & Collector Limited Edition Archiving"
+    category: "commercial_quoting"
+    tags: ["custom", "moq", "edition", "price", "quote", "定制", "报价", "限量"]
+    citation_source: "Southern Timber C2M Service Charter (Synthetic)"
+    content: >-
+      Bespoke furniture supports MOQ 1 piece under consumer_custom or numbered
+      batches of 5-30 pieces under artist_factory_collab. Each artist-factory
+      edition carries a laser-etched underside serial (ED-YYYY-XXXX), timber
+      moisture certificate, and collector provenance hash.
+
+workflows:
+  - id: "quote_to_sample"
+    name: "Joinery Spec-to-Kiln & Mockup Quote"
+    trigger: "Custom hardwood furniture brief or interior designer inquiry"
+    description: "Validates tenon & kiln limits, checks sustainable timber slab stock, schedules joinery mockup, and prepares export quote."
+    sla_minutes: 45
+    steps:
+      - step_no: 1
+        action: "Verify dimensions against 2600 mm kiln chamber & 3-axis CNC envelope"
+        owner: "Manufacturability Engine"
+        output_template: "Envelope and tenon-ratio audit completed for {concept_name}."
+      - step_no: 2
+        action: "Allocate seasoned timber lot (target 9.5% EMC) from kiln inventory"
+        owner: "Kiln Inventory Planner"
+        output_template: "Seasoned hardwood lot allocated (moisture verified <= 11.0% EMC)."
+      - step_no: 3
+        action: "Estimate CNC roughing + master hand-carving hours and lacquer curing"
+        owner: "Sunmao Timber Ops Agent"
+        output_template: "Production schedule drafted (est. 21 days incl. humidity-room lacquer cure)."
+      - step_no: 4
+        action: "Issue itemized FOB/CIF quotation with ISPM-15 crating specification"
+        owner: "Export Quote Generator"
+        output_template: "Client quote and joinery cutaway mockup approval pack sent."
+
+  - id: "order_anomaly_alert"
+    name: "Timber Moisture Drift & Lacquer Cure Alert"
+    trigger: "Kiln EMC drift > 12%, grain check detected, or lacquer chamber RH deviation"
+    description: "Halts milling on out-of-spec boards, routes replacement seasoned blank, and updates buyer delivery timeline."
+    sla_minutes: 20
+    steps:
+      - step_no: 1
+        action: "Log moisture meter reading and isolate affected timber batch"
+        owner: "Kiln Sensor Monitor"
+        output_template: "Timber anomaly quarantined on order {order_ref}: {anomaly_reason}."
+      - step_no: 2
+        action: "Reassign order to pre-conditioned backup timber lot"
+        owner: "Master Joiner Dispatch"
+        output_template: "Backup seasoned lot pulled; carving bench sequence re-balanced."
+      - step_no: 3
+        action: "Notify interior buyer and update C2M SLA tracking ledger"
+        owner: "Sunmao Timber Ops Agent"
+        output_template: "Buyer notified with updated curing milestone and QC photo checkpoint."
+
+scenario_showcases:
+  - id: "HWD-SC-01"
+    title: "Zero-Rework AI Joinery & Kiln Feasibility Screening"
+    pain_point: "Concept renders frequently feature impossible cantilevers or cross-grain carvings that crack during chiseling."
+    ai_solution: "YAML craft rules catch shallow tenons, wet timber, overhangs, and 3-axis CNC limits before a single board is cut."
+    impact_metric: "74% reduction in rejected timber blanks (synthetic pilot benchmark)"
+  - id: "HWD-SC-02"
+    title: "Artist-Factory Numbered Heirloom Editions"
+    pain_point: "Master carvers lack transparent digital channels to co-create limited runs with modern spatial designers."
+    ai_solution: "Numbered ED-YYYY-XXXX editions with automatic artist/workshop/IP revenue sharing upon delivery QC."
+    impact_metric: "2.3x higher average order value on co-signed heirloom editions"
+  - id: "HWD-SC-03"
+    title: "Cross-Border Hospitality & Gallery RFQ Desk"
+    pain_point: "Workshops struggle to answer overseas hospitality buyers about ISPM-15 crating, EMC climate adaptation, and lead times."
+    ai_solution: "Grounded Industry Agent produces multilingual technical responses and logs CRM follow-up sequences."
+    impact_metric: "3.1x faster technical RFQ conversion for overseas tea-house & hotel projects"
+
+kpi_metrics:
+  - key: "timber_blank_pass_rate"
+    label: "First-Cut Timber Blank Pass Rate"
+    value: 96.1
+    unit: "%"
+    delta_pct: 8.2
+  - key: "avg_production_days"
+    label: "Avg Bespoke Production Cycle"
+    value: 20.5
+    unit: "days"
+    delta_pct: -22.5
+  - key: "kiln_emc_compliance"
+    label: "Kiln EMC Spec Compliance"
+    value: 99.1
+    unit: "%"
+    delta_pct: 5.1
+  - key: "monthly_qualified_inquiries"
+    label: "Qualified Gallery & Trade RFQs"
+    value: 31
+    unit: "leads"
+    delta_pct: 19.2
+
+sample_crm_accounts:
+  - account_id: "ACC-HWD-01"
+    company_alias: "Kyoto Tea Pavilion Interiors (Synthetic)"
+    region: "Japan"
+    tier: "strategic"
+    annual_volume_usd: 240000
+    status: "active"
+  - account_id: "ACC-HWD-02"
+    company_alias: "Casa Madera Design Studio (Synthetic)"
+    region: "Spain"
+    tier: "growth"
+    annual_volume_usd: 115000
+    status: "quoting"
+  - account_id: "ACC-HWD-03"
+    company_alias: "Harborview Architectural Living (Synthetic)"
+    region: "United States"
+    tier: "strategic"
+    annual_volume_usd: 310000
+    status: "active"

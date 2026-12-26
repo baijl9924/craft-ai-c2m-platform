@@ -1,0 +1,154 @@
+# Classical Hardwood Furniture Manufacturability Craft Rules
+# Maintainable by non-programmers (master carpenters, kiln supervisors, FDEs).
+# Severity levels:
+#   - critical -> verdict becomes "not_manufacturable"
+#   - major    -> verdict becomes "needs_revision" (unless a critical rule also failed)
+
+version: "1.0"
+industry_cluster: "hardwood_furniture"
+default_studio_id: "workshop_hardwood_beta"
+craft_domain_notes: >-
+  Rules encode classical mortise-and-tenon joinery proportions, kiln equilibrium
+  moisture control, cantilever stability, wood-grain relief carving integrity,
+  and traditional lacquer/oil finish compatibility.
+
+rules:
+  - rule_id: "HWD-001"
+    name: "Mortise-and-Tenon Joint Depth Ratio"
+    category: "structural_joinery"
+    checks:
+      - severity: "critical"
+        field: "tenon_depth_ratio"
+        operator: "lt"
+        threshold: 0.35
+        where: "Primary leg-to-apron mortise-and-tenon joint"
+        reason: "Tenon depth ratio ({measured}) is below 0.35 of receiving stile width; joint cannot resist racking loads and will separate."
+        modification: "Extend tenon length to achieve a 0.55-0.75 depth ratio with wedged or haunched shoulder support."
+      - severity: "critical"
+        field: "tenon_depth_ratio"
+        operator: "gt"
+        threshold: 0.85
+        where: "Receiving post mortise cheek"
+        reason: "Tenon depth ratio ({measured}) exceeds 0.85, leaving dangerously thin outer post wall prone to splitting."
+        modification: "Limit blind tenon depth ratio to <= 0.75 or convert to an articulated through-tenon with external cheek shoulder."
+      - severity: "major"
+        field: "tenon_depth_ratio"
+        operator: "lt"
+        threshold: 0.50
+        where: "Secondary rail mortise-and-tenon joint"
+        reason: "Tenon depth ratio ({measured}) is below the 0.50 heirloom durability target."
+        modification: "Deepen mortise pocket and lengthen tenon to 0.55-0.70 ratio."
+
+  - rule_id: "HWD-002"
+    name: "Timber Equilibrium Moisture Content (EMC)"
+    category: "kiln_conditioning"
+    checks:
+      - severity: "critical"
+        field: "moisture_content_pct"
+        operator: "gt"
+        threshold: 14.0
+        where: "Solid hardwood panels and structural rails"
+        reason: "Timber moisture content ({measured}%) exceeds the 14.0% structural ceiling; green/unseasoned stock will check, split, and distort tenons."
+        modification: "Complete kiln drying and 14-day equilibrium resting to bring moisture content within 8.0%-12.0% before milling."
+      - severity: "major"
+        field: "moisture_content_pct"
+        operator: "gt"
+        threshold: 12.0
+        where: "Wide panel stock"
+        reason: "Timber moisture content ({measured}%) is above the 12.0% precision joinery upper bound."
+        modification: "Run secondary dehumidification conditioning to reach 9.0%-11.5% EMC."
+
+  - rule_id: "HWD-003"
+    name: "Cantilever Overhang Ratio"
+    category: "structural_balance"
+    checks:
+      - severity: "critical"
+        field: "overhang_cantilever_ratio"
+        operator: "gt"
+        threshold: 0.35
+        where: "Unsupported tabletop / console wing overhang"
+        reason: "Unsupported cantilever ratio ({measured} > 0.35) induces tip-over instability and cross-grain sag under load."
+        modification: "Reduce overhang ratio to <= 0.25 or introduce arched spandrel brackets and twin sliding dovetail battens."
+      - severity: "major"
+        field: "overhang_cantilever_ratio"
+        operator: "gt"
+        threshold: 0.25
+        where: "Tabletop end overhang"
+        reason: "Cantilever overhang ratio ({measured}) exceeds 0.25 recommended unsupported proportion."
+        modification: "Add underside cloud-head corbel braces or shorten unsupported wing to <= 0.25."
+
+  - rule_id: "HWD-004"
+    name: "Relief Carving Grain Orientation & Undercut Integrity"
+    category: "carving_craft"
+    checks:
+      - severity: "critical"
+        when:
+          - field: "cross_grain_carving"
+            operator: "eq"
+            threshold: true
+        field: "carving_relief_depth_mm"
+        operator: "gt"
+        threshold: 12.0
+        where: "Carved crest rail / armrest relief"
+        reason: "Deep cross-grain carving ({measured} mm > 12.0 mm) creates fragile short-grain fibers that chip during chiseling and snap under seasonal wood movement."
+        modification: "Re-orient blank so scroll lines follow longitudinal grain, or cap cross-grain relief depth at <= 6.0 mm."
+      - severity: "major"
+        when:
+          - field: "cross_grain_carving"
+            operator: "eq"
+            threshold: true
+        field: "carving_relief_depth_mm"
+        operator: "gt"
+        threshold: 6.0
+        where: "Decorative relief panel"
+        reason: "Cross-grain carving depth ({measured} mm) exceeds 6.0 mm safe chip-out limit."
+        modification: "Align motif grain longitudinally or lower relief depth to <= 6.0 mm with chamfered edges."
+
+  - rule_id: "HWD-005"
+    name: "Kiln Stabilization & Traditional Surface Finish Compatibility"
+    category: "surface_finishing"
+    checks:
+      - severity: "critical"
+        when:
+          - field: "kiln_dried"
+            operator: "eq"
+            threshold: false
+        field: "finish_type"
+        operator: "in"
+        threshold: ["natural_raw_lacquer", "pu_matte_seal"]
+        where: "Sealed topcoat finish layer"
+        reason: "Applying sealed finish ({measured}) onto non-kiln-dried timber traps internal moisture and causes blistering and delamination."
+        modification: "Require kiln stabilization (8%-12% EMC) prior to applying raw lacquer or polyurethane topcoat."
+      - severity: "major"
+        when:
+          - field: "timber_oil_content"
+            operator: "eq"
+            threshold: "high"
+        field: "finish_type"
+        operator: "eq"
+        threshold: "water_based_poly"
+        where: "Oily hardwood surface finish"
+        reason: "Natural resins in high-oil hardwood repel water-based polyurethane ({measured}), causing fisheye defects and poor adhesion."
+        modification: "Switch to traditional natural raw lacquer, tung oil-wax blend, or apply a dewaxed shellac barrier coat first."
+
+equipment_rules:
+  - rule_id: "HWD-EQ-001"
+    name: "CNC Axis Capability vs. 3D Undercut Carving"
+    severity: "major"
+    critical_when_false_field: "hand_carving_fallback"
+    concept_field: "required_cnc_axes"
+    equipment_field: "cnc_axes"
+    operator: "gt"
+    where: "3D sculpted undercut relief"
+    reason: "Design specifies {measured}-axis CNC carving, exceeding the workshop's {limit}-axis CNC envelope."
+    modification: "Split machining into 3-axis roughing followed by master hand-carving finish, or simplify undercuts for 3-axis indexing."
+
+  - rule_id: "HWD-EQ-002"
+    name: "Kiln Chamber Maximum Board Length"
+    severity: "critical"
+    concept_field: "max_component_length_mm"
+    equipment_field: "kiln_max_length_mm"
+    operator: "gt"
+    where: "Single-piece slab / long rail"
+    reason: "Longest solid component ({measured} mm) exceeds workshop kiln drying chamber capacity ({limit} mm)."
+    modification: "Keep single-piece slab length <= {limit} mm or design a framed mitered spline assembly."

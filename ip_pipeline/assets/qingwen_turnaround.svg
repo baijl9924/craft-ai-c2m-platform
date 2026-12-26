@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Qingwen Character Turnaround Sheet (IP-CHAR-02)</title>
+  <desc>Original Studio Creation (Clean Room). Stylized coastal guardian character Qingwen (Far-Hearing Tide Echo Listener). Traditional coastal maritime folklore prototypes and religious site names are public cultural heritage and are NOT claimed as exclusive intellectual property.</desc>
+  <defs>
+    <linearGradient id="hdrJade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#123830"/>
+      <stop offset="65%" stop-color="#1E5F52"/>
+      <stop offset="100%" stop-color="#2D7E6E"/>
+    </linearGradient>
+    <linearGradient id="jadeRobe" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#246E5F"/>
+      <stop offset="100%" stop-color="#133D35"/>
+    </linearGradient>
+    <linearGradient id="bronzeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFB17E"/>
+      <stop offset="50%" stop-color="#B07D4F"/>
+      <stop offset="100%" stop-color="#764F2C"/>
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E7D2"/>
+      <stop offset="100%" stop-color="#DEC8A4"/>
+    </linearGradient>
+    <linearGradient id="skinJade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7E0CC"/>
+      <stop offset="100%" stop-color="#E4C1A5"/>
+    </linearGradient>
+    <radialGradient id="echoGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8EF2E3" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#4DB6AC" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#4DB6AC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="jadeGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DCE5DF" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="#F2F6F3"/>
+  <rect x="0" y="92" width="1210" height="754" fill="url(#jadeGrid)"/>
+
+  <!-- Header -->
+  <rect width="1600" height="92" fill="url(#hdrJade)"/>
+  <rect x="0" y="88" width="1600" height="4" fill="url(#bronzeGrad)"/>
+  <!-- Spiral Shell Header Emblem -->
+  <circle cx="54" cy="46" r="24" fill="none" stroke="#DFB17E" stroke-width="2.5"/>
+  <path d="M 54 46 m -3 0 a 3 3 0 1 0 6 0 a 7 7 0 1 0 -14 0 a 12 12 0 1 0 24 0 a 17 17 0 1 0 -34 0" fill="none" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="96" y="42" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#F2F6F3">QINGWEN (清闻) / FAR-HEARING TIDE ECHO LISTENER</text>
+  <text x="96" y="70" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#A6DDD3" letter-spacing="1.5">CHARACTER DESIGN TURNAROUND SHEET | BRONZE-JADE ACOUSTIC SHELL &amp; WAVE-SCROLL ATTIRE | CLEAN-ROOM ORIGINAL IP</text>
+  <rect x="1390" y="24" width="178" height="44" rx="6" fill="#0F2D26" stroke="#DFB17E" stroke-width="1.5"/>
+  <text x="1479" y="51" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="bold" fill="#DFB17E">ID: IP-CHAR-02</text>
+
+  <!-- Proportion Lines -->
+  <g stroke="#BBC8C1" stroke-width="1" stroke-dasharray="6,6">
+    <line x1="65" y1="195" x2="1185" y2="195"/>
+    <line x1="65" y1="275" x2="1185" y2="275"/>
+    <line x1="65" y1="355" x2="1185" y2="355"/>
+    <line x1="65" y1="435" x2="1185" y2="435"/>
+    <line x1="65" y1="515" x2="1185" y2="515"/>
+    <line x1="65" y1="595" x2="1185" y2="595"/>
+    <line x1="65" y1="675" x2="1185" y2="675"/>
+    <line x1="65" y1="745" x2="1185" y2="745"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#63746D">
+    <text x="20" y="199">6.3H</text>
+    <text x="20" y="279">5.3H</text>
+    <text x="20" y="359">4.3H</text>
+    <text x="20" y="439">3.3H</text>
+    <text x="20" y="519">2.3H</text>
+    <text x="20" y="599">1.3H</text>
+    <text x="20" y="679">0.5H</text>
+    <text x="20" y="749">BASE</text>
+  </g>
+
+  <!-- ==================== POSE 1: FRONT VIEW (x=235) ==================== -->
+  <g id="qingwen-front" transform="translate(235, 0)">
+    <ellipse cx="0" cy="748" rx="95" ry="14" fill="#1E5F52" opacity="0.14"/>
+
+    <!-- Flowing Wave-Scroll Ribbons Behind -->
+    <path d="M -52 330 C -115 395 -122 520 -82 612 C -58 585 -46 540 -50 470 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="2"/>
+    <path d="M 52 330 C 115 395 122 520 82 612 C 58 585 46 540 50 470 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="2"/>
+
+    <!-- Soft Harbor Boots -->
+    <path d="M -30 676 L -34 744 L -8 744 L -6 676 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+    <path d="M 6 676 L 8 744 L 34 744 L 30 676 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+
+    <!-- Layered Wave-Scroll Skirt -->
+    <path d="M -46 446 L 46 446 L 86 696 Q 44 714 0 698 Q -44 714 -86 696 Z" fill="url(#jadeRobe)" stroke="#132A26" stroke-width="2.2"/>
+    <!-- Center Sand Panel -->
+    <path d="M -26 448 L 26 448 L 38 696 Q 0 708 -38 696 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="1.8"/>
+    <!-- Concentric Wave Scroll Border -->
+    <path d="M -82 674 Q -54 654 -28 674 T 28 674 T 82 674" fill="none" stroke="#4DB6AC" stroke-width="3.2"/>
+    <path d="M -78 656 Q -52 638 -26 656 T 26 656 T 78 656" fill="none" stroke="#DFB17E" stroke-width="2"/>
+
+    <!-- Upper Cross-Collar Jade Robe -->
+    <path d="M -44 306 L 44 306 L 48 450 L -48 450 Z" fill="url(#jadeRobe)" stroke="#132A26" stroke-width="2.2"/>
+    <path d="M -26 306 L 14 380 L 26 306" fill="none" stroke="#E6D5B8" stroke-width="8"/>
+    <path d="M -26 306 L 14 380 L 26 306" fill="none" stroke="#B07D4F" stroke-width="2.5"/>
+
+    <!-- Wide Wave-Scroll Sleeves -->
+    <!-- Left Sleeve -->
+    <path d="M -44 316 L -102 428 L -70 482 L -36 442 Z" fill="url(#sandGrad)" stroke="#1E5F52" stroke-width="2"/>
+    <path d="M -98 426 Q -84 456 -68 476" fill="none" stroke="#4DB6AC" stroke-width="4"/>
+    <circle cx="-68" cy="462" r="10" fill="url(#skinJade)" stroke="#22303C" stroke-width="1.6"/>
+    <!-- Right Sleeve Holding Chime Baton -->
+    <path d="M 44 316 L 102 422 L 72 478 L 36 440 Z" fill="url(#sandGrad)" stroke="#1E5F52" stroke-width="2"/>
+    <path d="M 98 422 Q 86 452 70 472" fill="none" stroke="#4DB6AC" stroke-width="4"/>
+    <circle cx="70" cy="458" r="10" fill="url(#skinJade)" stroke="#22303C" stroke-width="1.6"/>
+    <!-- Curved Acoustic Baton -->
+    <path d="M 68 458 L 112 368" stroke="url(#bronzeGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="114" cy="364" r="7" fill="#4DB6AC" stroke="#B07D4F" stroke-width="2"/>
+
+    <!-- Waist Belt & Suspended Cast-Bronze Tide Bell -->
+    <rect x="-48" y="434" width="96" height="24" rx="4" fill="#16443B" stroke="#DFB17E" stroke-width="2"/>
+    <circle cx="0" cy="446" r="14" fill="url(#bronzeGrad)" stroke="#132A26" stroke-width="1.8"/>
+    <circle cx="0" cy="446" r="6" fill="#4DB6AC"/>
+    <!-- Tide Bell Hanging on Left Hip -->
+    <g transform="translate(-44, 458)">
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#DFB17E" stroke-width="2.5"/>
+      <path d="M -14 68 Q -12 32 0 28 Q 12 32 14 68 Z" fill="url(#bronzeGrad)" stroke="#22303C" stroke-width="2"/>
+      <ellipse cx="0" cy="68" rx="14" ry="4" fill="#764F2C"/>
+      <circle cx="0" cy="72" r="4" fill="#4DB6AC"/>
+      <line x1="0" y1="76" x2="0" y2="104" stroke="#4DB6AC" stroke-width="3"/>
+    </g>
+
+    <!-- Layered Dark Slate Back Hair (framed around neck) -->
+    <path d="M -40 232 C -46 276 -42 308 -28 318 L -14 312 L -14 276 L 14 276 L 14 312 L 28 318 C 42 308 46 276 40 232 C 38 198 20 192 0 192 C -20 192 -38 198 -40 232 Z" fill="#22303C"/>
+    <!-- Neck -->
+    <rect x="-10" y="274" width="20" height="34" rx="8" fill="url(#skinJade)"/>
+    <!-- Face -->
+    <path d="M -29 232 C -29 266 -15 282 0 284 C 15 282 29 266 29 232 C 29 208 16 198 0 198 C -16 198 -29 208 -29 232 Z" fill="url(#skinJade)" stroke="#22303C" stroke-width="2"/>
+    <!-- Serene Eyes -->
+    <path d="M -19 236 Q -12 231 -5 236" fill="none" stroke="#22303C" stroke-width="2.2"/>
+    <path d="M 5 236 Q 12 231 19 236" fill="none" stroke="#22303C" stroke-width="2.2"/>
+    <ellipse cx="-12" cy="246" rx="4.8" ry="5.5" fill="#1E5F52"/>
+    <circle cx="-11" cy="244" r="1.8" fill="#FFFFFF"/>
+    <ellipse cx="12" cy="246" rx="4.8" ry="5.5" fill="#1E5F52"/>
+    <circle cx="13" cy="244" r="1.8" fill="#FFFFFF"/>
+    <path d="M -5 266 Q 0 270 5 266" fill="none" stroke="#9A6650" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Signature Spiral Acoustic Shell Ear-Cuff (Viewer Left / Character Right Ear) -->
+    <g transform="translate(-34, 246)">
+      <circle cx="0" cy="0" r="24" fill="url(#echoGlow)"/>
+      <circle cx="0" cy="0" r="13" fill="url(#bronzeGrad)" stroke="#132A26" stroke-width="1.8"/>
+      <path d="M 0 0 m -2 0 a 2 2 0 1 0 4 0 a 5 5 0 1 0 -10 0 a 8 8 0 1 0 16 0" fill="none" stroke="#4DB6AC" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <!-- Hair Bangs & Jade Comb Ornament -->
+    <path d="M -32 232 Q -28 200 0 196 Q 28 200 32 232 Q 20 212 8 224 Q 0 208 -10 224 Q -22 210 -32 232 Z" fill="#22303C"/>
+    <path d="M -18 202 Q 0 192 18 202" fill="none" stroke="#4DB6AC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="197" r="4" fill="#DFB17E"/>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">FRONT VIEW (STANDARD)</text>
+  </g>
+
+  <!-- ==================== POSE 2: 3/4 LISTENING POSE (x=635) ==================== -->
+  <g id="qingwen-listen" transform="translate(635, 0)">
+    <ellipse cx="0" cy="748" rx="108" ry="15" fill="#1E5F52" opacity="0.14"/>
+    <!-- Swirl Ribbon -->
+    <path d="M 38 340 C 122 390 144 500 108 618 C 82 590 66 534 52 460 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="2"/>
+
+    <!-- Boots -->
+    <path d="M -36 680 L -46 744 L -18 744 L -12 680 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+    <path d="M 14 680 L 24 744 L 52 744 L 40 680 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+
+    <!-- Flowing Skirt (Leaning Gently Right) -->
+    <path d="M -42 444 L 42 444 L 94 692 Q 36 716 -12 698 Q -58 712 -84 688 Z" fill="url(#jadeRobe)" stroke="#132A26" stroke-width="2.2"/>
+    <path d="M -20 448 L 28 448 L 52 694 Q 14 708 -22 696 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="1.8"/>
+    <path d="M -78 668 Q -42 648 -8 668 T 86 672" fill="none" stroke="#4DB6AC" stroke-width="3.2"/>
+
+    <!-- Upper Torso -->
+    <path d="M -38 306 L 38 308 L 44 448 L -42 448 Z" fill="url(#jadeRobe)" stroke="#132A26" stroke-width="2.2"/>
+    <path d="M -18 306 L 16 378 L 28 308" fill="none" stroke="#E6D5B8" stroke-width="7"/>
+    <path d="M -18 306 L 16 378 L 28 308" fill="none" stroke="#B07D4F" stroke-width="2.2"/>
+
+    <!-- Belt & Active Resonating Tide Bell Held Forward -->
+    <rect x="-42" y="434" width="86" height="24" rx="4" fill="#16443B" stroke="#DFB17E" stroke-width="2"/>
+    <!-- Left Arm Steadying Tide Bell -->
+    <path d="M -38 324 L -84 416 L -54 468 L -30 444 Z" fill="url(#sandGrad)" stroke="#1E5F52" stroke-width="2"/>
+    <circle cx="-62" cy="460" r="10" fill="url(#skinJade)" stroke="#22303C" stroke-width="1.6"/>
+    <g transform="translate(-76, 464)">
+      <circle cx="0" cy="48" r="40" fill="url(#echoGlow)"/>
+      <path d="M -16 66 Q -14 26 0 22 Q 14 26 16 66 Z" fill="url(#bronzeGrad)" stroke="#22303C" stroke-width="2"/>
+      <circle cx="0" cy="70" r="4.5" fill="#4DB6AC"/>
+      <!-- Soundwave ripples around bell -->
+      <path d="M -28 32 A 34 34 0 0 0 -28 66" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+      <path d="M -40 22 A 48 48 0 0 0 -40 76" fill="none" stroke="#DFB17E" stroke-width="1.6" stroke-dasharray="5,3"/>
+    </g>
+
+    <!-- Right Arm Raised Gently to Cup Acoustic Shell Ear-Cuff -->
+    <path d="M 36 322 L 76 346 L 44 264 L 26 276 L 46 336 L 22 346 Z" fill="url(#sandGrad)" stroke="#1E5F52" stroke-width="2"/>
+    <circle cx="34" cy="264" r="9.5" fill="url(#skinJade)" stroke="#22303C" stroke-width="1.6"/>
+
+    <!-- Head (3/4 turned rightward listening to distant waves) -->
+    <path d="M -38 232 C -42 276 -36 308 -20 318 L -12 310 L -12 276 L 14 276 L 14 310 L 24 316 C 36 306 40 276 34 232 C 32 198 16 192 -2 192 C -20 192 -36 198 -38 232 Z" fill="#22303C"/>
+    <rect x="-10" y="274" width="20" height="34" rx="8" fill="url(#skinJade)"/>
+    <path d="M -24 232 C -24 266 -12 282 4 284 C 18 282 30 264 30 232 C 30 208 18 198 2 198 C -14 198 -24 208 -24 232 Z" fill="url(#skinJade)" stroke="#22303C" stroke-width="2"/>
+    <ellipse cx="14" cy="245" rx="4.5" ry="5.5" fill="#1E5F52"/>
+    <circle cx="15" cy="243" r="1.8" fill="#FFFFFF"/>
+    <path d="M 10 266 Q 16 269 20 265" fill="none" stroke="#9A6650" stroke-width="1.8"/>
+    <path d="M -28 230 Q -24 200 2 196 Q 28 200 32 230 Q 20 212 10 222 Q -2 208 -14 222 Z" fill="#22303C"/>
+    <path d="M -14 202 Q 2 192 18 202" fill="none" stroke="#4DB6AC" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Highlighted Acoustic Shell Ear-Cuff on Ear Side + Incoming Echo Waves -->
+    <g transform="translate(-24, 248)">
+      <circle cx="0" cy="0" r="26" fill="url(#echoGlow)"/>
+      <circle cx="0" cy="0" r="13" fill="url(#bronzeGrad)" stroke="#132A26" stroke-width="2"/>
+      <path d="M 0 0 m -2 0 a 2 2 0 1 0 4 0 a 5 5 0 1 0 -10 0 a 8 8 0 1 0 16 0" fill="none" stroke="#4DB6AC" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Incoming Echo Wave Arcs -->
+      <path d="M 80 -32 A 56 56 0 0 1 80 32" fill="none" stroke="#4DB6AC" stroke-width="2.2"/>
+      <path d="M 102 -46 A 78 78 0 0 1 102 46" fill="none" stroke="#DFB17E" stroke-width="2" stroke-dasharray="6,4"/>
+      <path d="M 124 -58 A 100 100 0 0 1 124 58" fill="none" stroke="#4DB6AC" stroke-width="1.5" stroke-dasharray="4,5"/>
+    </g>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">3/4 TIDE-ECHO LISTENING POSE</text>
+  </g>
+
+  <!-- ==================== POSE 3: BACK VIEW (x=1015) ==================== -->
+  <g id="qingwen-back" transform="translate(1015, 0)">
+    <ellipse cx="0" cy="748" rx="95" ry="14" fill="#1E5F52" opacity="0.14"/>
+    <path d="M -30 676 L -34 744 L -8 744 L -6 676 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+    <path d="M 6 676 L 8 744 L 34 744 L 30 676 Z" fill="#22303C" stroke="#B07D4F" stroke-width="1.8"/>
+
+    <!-- Pleated Back Skirt -->
+    <path d="M -46 446 L 46 446 L 86 696 Q 0 714 -86 696 Z" fill="url(#jadeRobe)" stroke="#132A26" stroke-width="2.2"/>
+    <line x1="-22" y1="448" x2="-36" y2="698" stroke="#133D35" stroke-width="2"/>
+    <line x1="22" y1="448" x2="36" y2="698" stroke="#133D35" stroke-width="2"/>
+    <path d="M -82 674 Q -42 652 0 674 T 82 674" fill="none" stroke="#4DB6AC" stroke-width="3.2"/>
+
+    <!-- Draped Acoustic Capelet -->
+    <path d="M -52 308 L 52 308 L 80 468 Q 0 502 -80 468 Z" fill="url(#sandGrad)" stroke="#B07D4F" stroke-width="2.2"/>
+    <!-- Spiral Nautilus Back Emblem -->
+    <circle cx="0" cy="396" r="36" fill="#1E5F52" stroke="url(#bronzeGrad)" stroke-width="3"/>
+    <path d="M 0 396 m -3 0 a 3 3 0 1 0 6 0 a 9 9 0 1 0 -18 0 a 16 16 0 1 0 32 0 a 23 23 0 1 0 -46 0" fill="none" stroke="#E6D5B8" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- Back Bow & Chime Bead Streamers -->
+    <rect x="-46" y="440" width="92" height="22" rx="4" fill="#16443B" stroke="#DFB17E" stroke-width="2"/>
+    <path d="M -8 460 L -24 585 L -8 576 L 0 462 Z" fill="#4DB6AC" stroke="#132A26" stroke-width="1.2"/>
+    <path d="M 8 460 L 24 585 L 8 576 L 0 462 Z" fill="#DFB17E" stroke="#132A26" stroke-width="1.2"/>
+    <circle cx="-16" cy="586" r="5" fill="#B07D4F"/>
+    <circle cx="16" cy="586" r="5" fill="#B07D4F"/>
+
+    <!-- Hair Back -->
+    <path d="M -38 230 C -44 282 -38 334 -24 352 L 24 352 C 38 334 44 282 38 230 C 36 196 18 192 0 192 C -18 192 -36 196 -38 230 Z" fill="#22303C"/>
+    <path d="M -22 214 Q 0 222 22 214" fill="none" stroke="#4DB6AC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="218" r="5" fill="#DFB17E"/>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">BACK VIEW (CAPELET &amp; SPIRAL)</text>
+  </g>
+
+  <!-- ==================== RIGHT SPEC SIDEBAR (x=1210..1600) ==================== -->
+  <rect x="1210" y="92" width="390" height="754" fill="#E8EFEA"/>
+  <line x1="1210" y1="92" x2="1210" y2="846" stroke="#BCCAC2" stroke-width="2"/>
+
+  <!-- Signature Motif Box -->
+  <text x="1236" y="132" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">SIGNATURE MOTIF: ACOUSTIC SHELL</text>
+  <rect x="1236" y="146" width="338" height="218" rx="10" fill="#12322B" stroke="#DFB17E" stroke-width="2"/>
+  <!-- Enlarged Spiral Shell -->
+  <g transform="translate(1335, 255)">
+    <circle cx="0" cy="0" r="58" fill="url(#echoGlow)"/>
+    <circle cx="0" cy="0" r="44" fill="url(#bronzeGrad)" stroke="#E6D5B8" stroke-width="2.5"/>
+    <path d="M 0 0 m -4 0 a 4 4 0 1 0 8 0 a 11 11 0 1 0 -22 0 a 19 19 0 1 0 38 0 a 28 28 0 1 0 -56 0" fill="none" stroke="#12322B" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 0 0 m -4 0 a 4 4 0 1 0 8 0 a 11 11 0 1 0 -22 0 a 19 19 0 1 0 38 0" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Enlarged Bronze Tide Bell -->
+  <g transform="translate(1485, 255)">
+    <line x1="0" y1="-64" x2="0" y2="-40" stroke="#DFB17E" stroke-width="3"/>
+    <path d="M -30 34 Q -26 -32 0 -40 Q 26 -32 30 34 Z" fill="url(#bronzeGrad)" stroke="#F2E7D2" stroke-width="2"/>
+    <path d="M -26 14 Q 0 2 26 14" fill="none" stroke="#1E5F52" stroke-width="3"/>
+    <ellipse cx="0" cy="34" rx="30" ry="7" fill="#764F2C"/>
+    <circle cx="0" cy="44" r="7" fill="#4DB6AC"/>
+    <path d="M 40 -14 A 42 42 0 0 1 40 26" fill="none" stroke="#4DB6AC" stroke-width="2.2"/>
+    <path d="M 54 -26 A 58 58 0 0 1 54 38" fill="none" stroke="#DFB17E" stroke-width="1.8" stroke-dasharray="4,3"/>
+  </g>
+
+  <!-- Color Palette -->
+  <text x="1236" y="402" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">OFFICIAL COLOR PALETTE</text>
+  <g transform="translate(1236, 418)" font-family="DejaVu Sans Mono, monospace" font-size="13">
+    <rect x="0" y="0" width="46" height="34" rx="5" fill="#1E5F52" stroke="#22303C"/>
+    <text x="58" y="15" font-weight="bold" fill="#22303C">Coastal Jade</text>
+    <text x="58" y="31" fill="#52625C">#1E5F52 | Primary Robe</text>
+
+    <rect x="0" y="46" width="46" height="34" rx="5" fill="#4DB6AC" stroke="#22303C"/>
+    <text x="58" y="61" font-weight="bold" fill="#22303C">Tide Seafoam</text>
+    <text x="58" y="77" fill="#52625C">#4DB6AC | Acoustic Echo</text>
+
+    <rect x="0" y="92" width="46" height="34" rx="5" fill="#B07D4F" stroke="#22303C"/>
+    <text x="58" y="107" font-weight="bold" fill="#22303C">Aged Bronze</text>
+    <text x="58" y="123" fill="#52625C">#B07D4F | Shell &amp; Bell</text>
+
+    <rect x="0" y="138" width="46" height="34" rx="5" fill="#E6D5B8" stroke="#22303C"/>
+    <text x="58" y="153" font-weight="bold" fill="#22303C">Parchment Sand</text>
+    <text x="58" y="169" fill="#52625C">#E6D5B8 | Wave Sleeves</text>
+
+    <rect x="0" y="184" width="46" height="34" rx="5" fill="#22303C" stroke="#22303C"/>
+    <text x="58" y="199" font-weight="bold" fill="#22303C">Harbor Slate</text>
+    <text x="58" y="215" fill="#52625C">#22303C | Hair &amp; Boots</text>
+  </g>
+
+  <!-- Adaptation Rules -->
+  <text x="1236" y="672" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#1E5F52">MERCHANDISE ADAPTATION RULES</text>
+  <rect x="1236" y="684" width="338" height="140" rx="8" fill="#F6F9F7" stroke="#BCCAC2" stroke-width="1.5"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="11.8" fill="#22303C">
+    <text x="1250" y="710">1. Proportions: 6.3 heads (hero), 2.5 heads (chibi).</text>
+    <text x="1250" y="734">2. Silhouette hooks: spiral ear-cuff + tide bell.</text>
+    <text x="1250" y="758">3. Enamel recess depth: 0.35 mm to 0.50 mm.</text>
+    <text x="1250" y="782">4. Wood carving sleeve ribbons attach to plinth.</text>
+    <text x="1250" y="806">5. Pair visual arcs symmetrically with Mingwang.</text>
+  </g>
+
+  <!-- Compliance Footer -->
+  <rect x="0" y="846" width="1600" height="54" fill="#122B25"/>
+  <text x="28" y="878" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#D4E8E2">Original Studio Creation (Clean Room) | Commercial Licensing &amp; Media</text>
+  <text x="1572" y="878" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#DFB17E">Public Heritage Notice: Traditional maritime folklore prototypes and religious site names are public heritage and are not claimed as exclusive IP.</text>
+</svg>

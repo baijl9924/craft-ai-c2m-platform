@@ -1,0 +1,331 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Mingwang Character Turnaround Sheet (IP-CHAR-01)</title>
+  <desc>Original Studio Creation (Clean Room). Stylized coastal guardian character Mingwang (Far-Sighted Horizon Scout). Traditional coastal maritime folklore prototypes and religious site names are public cultural heritage and are NOT claimed as exclusive intellectual property.</desc>
+  <defs>
+    <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B2E3C"/>
+      <stop offset="65%" stop-color="#0E4D64"/>
+      <stop offset="100%" stop-color="#196A7C"/>
+    </linearGradient>
+    <linearGradient id="cloakOuter" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#155B73"/>
+      <stop offset="100%" stop-color="#0B3242"/>
+    </linearGradient>
+    <linearGradient id="cloakInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38D3C4"/>
+      <stop offset="100%" stop-color="#1E8B8A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1CF85"/>
+      <stop offset="50%" stop-color="#D4A359"/>
+      <stop offset="100%" stop-color="#9A6D2E"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E6FFFA" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#2EC4B6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2EC4B6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7DEC8"/>
+      <stop offset="100%" stop-color="#E5BEA0"/>
+    </linearGradient>
+    <pattern id="studioGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E5DEC9" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="#F6F2EA"/>
+  <rect x="0" y="92" width="1210" height="754" fill="url(#studioGrid)"/>
+
+  <!-- Top Header Banner -->
+  <rect width="1600" height="92" fill="url(#hdrGrad)"/>
+  <rect x="0" y="88" width="1600" height="4" fill="url(#goldGrad)"/>
+  <circle cx="54" cy="46" r="24" fill="none" stroke="#D4A359" stroke-width="2.5"/>
+  <polygon points="54,24 60,40 76,46 60,52 54,68 48,52 32,46 48,40" fill="#2EC4B6"/>
+  <circle cx="54" cy="46" r="5" fill="#F4EFE6"/>
+  <text x="96" y="42" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#F4EFE6">MINGWANG (明望) / FAR-SIGHTED HORIZON SCOUT</text>
+  <text x="96" y="70" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#9BD8D3" letter-spacing="1.5">CHARACTER DESIGN TURNAROUND SHEET | LANTERN OPTICS &amp; WIND-CLOAK MOTIF | CLEAN-ROOM ORIGINAL IP</text>
+  <rect x="1390" y="24" width="178" height="44" rx="6" fill="#0B2430" stroke="#D4A359" stroke-width="1.5"/>
+  <text x="1479" y="51" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="bold" fill="#F1CF85">ID: IP-CHAR-01</text>
+
+  <!-- Head-Height Proportion Guide Lines (6.5 Heads) -->
+  <g stroke="#C6BFA9" stroke-width="1" stroke-dasharray="6,6">
+    <line x1="65" y1="185" x2="1185" y2="185"/>
+    <line x1="65" y1="265" x2="1185" y2="265"/>
+    <line x1="65" y1="345" x2="1185" y2="345"/>
+    <line x1="65" y1="425" x2="1185" y2="425"/>
+    <line x1="65" y1="505" x2="1185" y2="505"/>
+    <line x1="65" y1="585" x2="1185" y2="585"/>
+    <line x1="65" y1="665" x2="1185" y2="665"/>
+    <line x1="65" y1="745" x2="1185" y2="745"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#7B7463">
+    <text x="20" y="189">6.5H</text>
+    <text x="20" y="269">5.5H</text>
+    <text x="20" y="349">4.5H</text>
+    <text x="20" y="429">3.5H</text>
+    <text x="20" y="509">2.5H</text>
+    <text x="20" y="589">1.5H</text>
+    <text x="20" y="669">0.5H</text>
+    <text x="20" y="749">BASE</text>
+  </g>
+
+  <!-- ==================== POSE 1: FRONT VIEW (x=235) ==================== -->
+  <g id="mingwang-front" transform="translate(235, 0)">
+    <!-- Ground shadow -->
+    <ellipse cx="0" cy="748" rx="95" ry="14" fill="#0E4D64" opacity="0.14"/>
+    <!-- Back Wind-Cloak Silhouette -->
+    <path d="M -52 295 L -115 620 Q -70 650 -35 615 L -15 560 L 15 560 L 40 620 Q 82 652 122 612 L 58 295 Z" fill="url(#cloakOuter)" stroke="#102533" stroke-width="2.5"/>
+    <path d="M -46 315 L -95 604 Q -62 624 -36 598 L -18 552 L 18 552 L 38 602 Q 72 624 102 595 L 50 315 Z" fill="url(#cloakInner)" opacity="0.35"/>
+    <path d="M -112 606 Q -70 636 -36 602 M 38 606 Q 78 636 118 598" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+
+    <!-- Boots & Trousers -->
+    <path d="M -32 525 L -42 665 L -12 665 L -4 535 Z" fill="#1B263B"/>
+    <path d="M 32 525 L 42 665 L 12 665 L 4 535 Z" fill="#1B263B"/>
+    <!-- Left Boot -->
+    <path d="M -44 645 L -48 738 Q -48 746 -32 746 L -10 746 L -10 645 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <line x1="-45" y1="675" x2="-11" y2="675" stroke="#D4A359" stroke-width="3"/>
+    <line x1="-46" y1="705" x2="-11" y2="705" stroke="#2EC4B6" stroke-width="2"/>
+    <!-- Right Boot -->
+    <path d="M 10 645 L 10 746 L 34 746 Q 48 746 48 738 L 44 645 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <line x1="11" y1="675" x2="45" y2="675" stroke="#D4A359" stroke-width="3"/>
+    <line x1="11" y1="705" x2="46" y2="705" stroke="#2EC4B6" stroke-width="2"/>
+
+    <!-- Inner Ivory Coastal Tunic & Cross-Collar -->
+    <path d="M -42 296 L 42 296 L 54 555 L 12 570 L 0 532 L -12 570 L -54 555 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2.2"/>
+    <!-- Cross-collar teal trim -->
+    <path d="M -28 296 L 14 368 L 28 296" fill="none" stroke="#0E4D64" stroke-width="8"/>
+    <path d="M -28 296 L 14 368 L 28 296" fill="none" stroke="#D4A359" stroke-width="2.5"/>
+    <!-- Wave hem embroidery -->
+    <path d="M -52 536 Q -34 522 -18 536 T 18 536 T 52 536" fill="none" stroke="#2EC4B6" stroke-width="3"/>
+
+    <!-- Layered Shoulder Mantle (Asymmetric Wind-Cloak) -->
+    <path d="M -58 292 Q 0 272 58 292 L 76 376 Q 28 405 -6 370 Q -42 405 -78 368 Z" fill="url(#cloakOuter)" stroke="#102533" stroke-width="2.2"/>
+    <path d="M -73 360 Q -40 392 -6 360 Q 28 394 71 366" fill="none" stroke="url(#goldGrad)" stroke-width="3.5"/>
+    <!-- High Wave Collar -->
+    <path d="M -32 292 L -38 264 Q 0 278 38 264 L 32 292 Z" fill="#0E4D64" stroke="#D4A359" stroke-width="2"/>
+
+    <!-- Waist Sash & Compass Medallion -->
+    <rect x="-46" y="424" width="92" height="28" rx="4" fill="#0E4D64" stroke="#D4A359" stroke-width="2"/>
+    <path d="M -16 452 L -28 585 L -8 572 L -2 452 Z" fill="#2EC4B6" stroke="#0E4D64" stroke-width="1.5"/>
+    <path d="M 16 452 L 26 572 L 10 582 L 4 452 Z" fill="#D4A359" stroke="#0E4D64" stroke-width="1.5"/>
+    <circle cx="0" cy="438" r="18" fill="url(#goldGrad)" stroke="#1B263B" stroke-width="2"/>
+    <polygon points="0,424 4,434 14,438 4,442 0,452 -4,442 -14,438 -4,434" fill="#0E4D64"/>
+    <circle cx="0" cy="438" r="4" fill="#2EC4B6"/>
+
+    <!-- Left Arm (resting on hip) -->
+    <path d="M -54 322 L -84 415 L -62 458 L -42 444 L -56 412 L -38 345 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2"/>
+    <rect x="-69" y="430" width="24" height="20" rx="4" fill="#0E4D64" stroke="#D4A359" stroke-width="1.8" transform="rotate(-32 -57 440)"/>
+    <circle cx="-48" cy="454" r="11" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="1.8"/>
+
+    <!-- Right Arm Holding Horizon Lantern -->
+    <path d="M 54 322 L 96 408 L 116 418 L 106 438 L 76 422 L 40 348 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2"/>
+    <rect x="86" y="408" width="24" height="20" rx="4" fill="#0E4D64" stroke="#D4A359" stroke-width="1.8" transform="rotate(24 98 418)"/>
+    <circle cx="116" cy="426" r="11" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="1.8"/>
+
+    <!-- Horizon Lantern Prop -->
+    <g transform="translate(124, 426)">
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#D4A359" stroke-width="3"/>
+      <circle cx="0" cy="68" r="48" fill="url(#lanternGlow)"/>
+      <polygon points="0,28 24,42 24,94 0,108 -24,94 -24,42" fill="#0D3B4C" stroke="url(#goldGrad)" stroke-width="3.5"/>
+      <polygon points="0,38 15,48 15,88 0,98 -15,88 -15,48" fill="#5CE1D4"/>
+      <circle cx="0" cy="68" r="10" fill="#FFFFFF"/>
+      <line x1="0" y1="28" x2="0" y2="108" stroke="#D4A359" stroke-width="1.8"/>
+      <line x1="-24" y1="68" x2="24" y2="68" stroke="#D4A359" stroke-width="1.8"/>
+      <path d="M 0 108 L -5 130 L 5 130 Z" fill="#D4A359"/>
+    </g>
+
+    <!-- Neck & Head -->
+    <rect x="-11" y="264" width="22" height="30" rx="8" fill="url(#skinGrad)"/>
+    <!-- Back Hair -->
+    <path d="M -38 220 Q -48 258 -36 286 L 36 286 Q 48 258 38 220 Z" fill="#182738"/>
+    <!-- Topknot & Gold Hairpin -->
+    <ellipse cx="0" cy="182" rx="18" ry="14" fill="#182738" stroke="#0D1926" stroke-width="2"/>
+    <line x1="-34" y1="178" x2="38" y2="184" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="38" cy="184" r="5" fill="#2EC4B6" stroke="#D4A359" stroke-width="1.5"/>
+    <!-- Face -->
+    <path d="M -30 220 C -30 256 -16 274 0 276 C 16 274 30 256 30 220 C 30 196 18 188 0 188 C -18 188 -30 196 -30 220 Z" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="2"/>
+    <!-- Eyes & Brows -->
+    <path d="M -21 224 Q -13 219 -6 224" fill="none" stroke="#182738" stroke-width="2.5"/>
+    <path d="M 6 224 Q 13 219 21 224" fill="none" stroke="#182738" stroke-width="2.5"/>
+    <ellipse cx="-13" cy="235" rx="5.5" ry="6.5" fill="#0E4D64"/>
+    <circle cx="-11" cy="233" r="2" fill="#FFFFFF"/>
+    <ellipse cx="13" cy="235" rx="5.5" ry="6.5" fill="#0E4D64"/>
+    <circle cx="15" cy="233" r="2" fill="#FFFFFF"/>
+    <path d="M -5 256 Q 0 260 6 256" fill="none" stroke="#8C5B44" stroke-width="2" stroke-linecap="round"/>
+    <!-- Optical Horizon Monocle/Visor (over left/viewer-right eye) -->
+    <circle cx="14" cy="235" r="14" fill="#2EC4B6" fill-opacity="0.28" stroke="url(#goldGrad)" stroke-width="2.6"/>
+    <line x1="28" y1="235" x2="36" y2="230" stroke="#D4A359" stroke-width="2.4"/>
+    <circle cx="14" cy="235" r="9" fill="none" stroke="#7CEEE2" stroke-width="1" stroke-dasharray="3,2"/>
+    <!-- Front Windswept Hair Bangs -->
+    <path d="M -34 226 Q -32 190 0 186 Q 32 190 34 226 Q 26 206 16 218 Q 10 200 -2 216 Q -14 200 -22 220 Z" fill="#182738"/>
+    <path d="M -26 206 Q 0 198 26 206" fill="none" stroke="#D4A359" stroke-width="3"/>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">FRONT VIEW (STANDARD)</text>
+  </g>
+
+  <!-- ==================== POSE 2: THREE-QUARTER ACTION (x=635) ==================== -->
+  <g id="mingwang-action" transform="translate(635, 0)">
+    <ellipse cx="10" cy="748" rx="115" ry="15" fill="#0E4D64" opacity="0.14"/>
+    <!-- Billowing Wind-Cloak Dynamic Sweep -->
+    <path d="M -20 296 C 45 310 120 355 178 440 C 138 515 110 585 152 630 C 90 640 30 612 -18 552 L -60 440 Z" fill="url(#cloakOuter)" stroke="#102533" stroke-width="2.5"/>
+    <path d="M -12 320 C 40 340 105 378 152 444 C 112 512 90 568 124 610 C 78 616 28 592 -12 544 Z" fill="url(#cloakInner)" opacity="0.38"/>
+    <path d="M 150 622 C 92 632 34 606 -14 548" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+
+    <!-- Striding Legs -->
+    <path d="M -28 518 L -66 645 L -36 655 L -2 536 Z" fill="#1B263B"/>
+    <path d="M 16 518 L 62 648 L 32 658 L -4 536 Z" fill="#1B263B"/>
+    <!-- Front Boot -->
+    <path d="M -68 632 L -94 736 Q -94 746 -72 746 L -44 746 L -34 646 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <line x1="-74" y1="676" x2="-40" y2="682" stroke="#D4A359" stroke-width="3"/>
+    <!-- Back Boot -->
+    <path d="M 32 642 L 46 746 L 78 746 Q 92 746 88 734 L 64 636 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <line x1="38" y1="680" x2="72" y2="674" stroke="#D4A359" stroke-width="3"/>
+
+    <!-- Torso & Tunic (3/4 Turn Leftward Gaze) -->
+    <path d="M -40 296 L 34 298 L 44 546 L 4 562 L -20 532 L -52 548 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2.2"/>
+    <path d="M -26 296 L -4 368 L 16 298" fill="none" stroke="#0E4D64" stroke-width="8"/>
+    <path d="M -26 296 L -4 368 L 16 298" fill="none" stroke="#D4A359" stroke-width="2.5"/>
+
+    <!-- Shoulder Mantle -->
+    <path d="M -52 292 Q 0 274 52 298 L 78 370 Q 25 398 -18 366 Q -46 392 -68 358 Z" fill="url(#cloakOuter)" stroke="#102533" stroke-width="2.2"/>
+    <path d="M -62 350 Q -36 382 -14 358 Q 25 388 72 362" fill="none" stroke="url(#goldGrad)" stroke-width="3.2"/>
+
+    <!-- Waist Sash & Medallion -->
+    <rect x="-44" y="424" width="84" height="26" rx="4" fill="#0E4D64" stroke="#D4A359" stroke-width="2"/>
+    <circle cx="-12" cy="437" r="16" fill="url(#goldGrad)" stroke="#1B263B" stroke-width="2"/>
+    <circle cx="-12" cy="437" r="5" fill="#2EC4B6"/>
+
+    <!-- Extended Front Arm Holding Lantern High -->
+    <path d="M -40 318 L -108 356 L -126 350 L -120 374 L -94 382 L -32 346 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2"/>
+    <circle cx="-126" cy="360" r="11" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="1.8"/>
+    <!-- Elevated Glowing Horizon Lantern -->
+    <g transform="translate(-134, 362)">
+      <line x1="0" y1="0" x2="0" y2="24" stroke="#D4A359" stroke-width="3"/>
+      <circle cx="0" cy="60" r="56" fill="url(#lanternGlow)"/>
+      <polygon points="0,22 22,36 22,84 0,98 -22,84 -22,36" fill="#0D3B4C" stroke="url(#goldGrad)" stroke-width="3.2"/>
+      <polygon points="0,32 13,42 13,78 0,88 -13,78 -13,42" fill="#5CE1D4"/>
+      <circle cx="0" cy="60" r="9" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Back Arm Raised to Sight Horizon -->
+    <path d="M 32 318 L 62 292 L 32 232 L 18 242 L 38 294 L 18 332 Z" fill="#F4EFE6" stroke="#1B263B" stroke-width="2"/>
+    <circle cx="22" cy="232" r="9" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="1.6"/>
+
+    <!-- Head (3/4 View facing left) -->
+    <rect x="-12" y="264" width="20" height="30" rx="8" fill="url(#skinGrad)"/>
+    <!-- Flowing Hair Ribbon -->
+    <path d="M 16 186 Q 70 198 118 238 Q 84 224 44 214 Z" fill="#2EC4B6" stroke="#0E4D64" stroke-width="1.5"/>
+    <ellipse cx="8" cy="182" rx="17" ry="13" fill="#182738"/>
+    <line x1="-18" y1="176" x2="46" y2="188" stroke="url(#goldGrad)" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M -30 222 C -30 256 -18 274 -4 276 C 14 274 26 254 26 220 C 26 196 14 188 -2 188 C -18 188 -30 198 -30 222 Z" fill="url(#skinGrad)" stroke="#1B263B" stroke-width="2"/>
+    <!-- Eyes & Optical Sighting Arc -->
+    <ellipse cx="-14" cy="234" rx="5" ry="6" fill="#0E4D64"/>
+    <circle cx="-15" cy="232" r="2" fill="#FFFFFF"/>
+    <circle cx="-14" cy="234" r="14" fill="#2EC4B6" fill-opacity="0.3" stroke="url(#goldGrad)" stroke-width="2.5"/>
+    <!-- Horizon Sighting Reticle Lines -->
+    <path d="M -32 234 L -96 218 M -32 234 L -96 250" stroke="#2EC4B6" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <path d="M -86 210 A 62 62 0 0 0 -86 258" fill="none" stroke="#D4A359" stroke-width="1.5"/>
+    <path d="M -30 220 Q -26 188 2 186 Q 32 190 32 230 Q 22 206 10 216 Q 0 202 -12 214 Z" fill="#182738"/>
+    <path d="M -26 204 Q 2 196 26 206" fill="none" stroke="#D4A359" stroke-width="3"/>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">3/4 HORIZON SCOUTING POSE</text>
+  </g>
+
+  <!-- ==================== POSE 3: BACK VIEW (x=1015) ==================== -->
+  <g id="mingwang-back" transform="translate(1015, 0)">
+    <ellipse cx="0" cy="748" rx="95" ry="14" fill="#0E4D64" opacity="0.14"/>
+    <!-- Boots -->
+    <path d="M -36 620 L -42 744 L -12 744 L -10 620 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <path d="M 10 620 L 12 744 L 42 744 L 36 620 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <!-- Full Twin-Tail Wind-Cloak Back -->
+    <path d="M -54 292 L 54 292 L 106 620 Q 62 650 18 614 L 0 568 L -18 614 Q -62 650 -106 620 Z" fill="url(#cloakOuter)" stroke="#102533" stroke-width="2.5"/>
+    <path d="M -100 606 Q -62 634 -18 602 L 0 556 L 18 602 Q 62 634 100 606" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+    <!-- Embroidered Back Compass-Wave Crest -->
+    <circle cx="0" cy="408" r="44" fill="none" stroke="url(#goldGrad)" stroke-width="2.8"/>
+    <polygon points="0,368 9,398 39,408 9,418 0,448 -9,418 -39,408 -9,398" fill="#2EC4B6" stroke="#D4A359" stroke-width="1.5"/>
+    <circle cx="0" cy="408" r="10" fill="#0B3242" stroke="#F1CF85" stroke-width="2"/>
+    <path d="M -54 472 Q -27 454 0 472 T 54 472" fill="none" stroke="#2EC4B6" stroke-width="3"/>
+    <path d="M -66 494 Q -33 476 0 494 T 66 494" fill="none" stroke="#D4A359" stroke-width="2.2"/>
+    <!-- Shoulder Yoke & Collar -->
+    <path d="M -58 292 Q 0 272 58 292 L 70 342 Q 0 364 -70 342 Z" fill="#0B3242" stroke="#D4A359" stroke-width="2.2"/>
+    <path d="M -32 292 L -36 266 Q 0 280 36 266 L 32 292 Z" fill="#0E4D64" stroke="#D4A359" stroke-width="2"/>
+    <!-- Hair Back + Twin Streamers -->
+    <ellipse cx="0" cy="182" rx="18" ry="14" fill="#182738"/>
+    <line x1="-38" y1="180" x2="38" y2="180" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -32 212 C -34 252 -24 272 0 276 C 24 272 34 252 32 212 C 30 190 16 186 0 186 C -16 186 -30 190 -32 212 Z" fill="#182738"/>
+    <path d="M -26 206 Q 0 212 26 206" fill="none" stroke="#D4A359" stroke-width="3"/>
+    <path d="M -4 206 L -22 318 L -8 312 L 0 212 Z" fill="#2EC4B6" stroke="#0E4D64" stroke-width="1.2"/>
+    <path d="M 4 206 L 22 326 L 8 318 L 0 212 Z" fill="#D4A359" stroke="#0E4D64" stroke-width="1.2"/>
+
+    <text x="0" y="792" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">BACK VIEW (CREST &amp; CLOAK)</text>
+  </g>
+
+  <!-- ==================== RIGHT SPEC SIDEBAR (x=1210..1600) ==================== -->
+  <rect x="1210" y="92" width="390" height="754" fill="#EFEAE0"/>
+  <line x1="1210" y1="92" x2="1210" y2="846" stroke="#C8C0AE" stroke-width="2"/>
+
+  <!-- Motif Callout Box -->
+  <text x="1236" y="132" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">SIGNATURE MOTIF: LANTERN OPTICS</text>
+  <rect x="1236" y="146" width="338" height="218" rx="10" fill="#0D2C3A" stroke="#D4A359" stroke-width="2"/>
+  <!-- Enlarged Lantern Emblem -->
+  <g transform="translate(1330, 255)">
+    <circle cx="0" cy="0" r="64" fill="url(#lanternGlow)"/>
+    <polygon points="0,-54 42,-28 42,28 0,54 -42,28 -42,-28" fill="#0B2430" stroke="url(#goldGrad)" stroke-width="4"/>
+    <polygon points="0,-38 28,-18 28,18 0,38 -28,18 -28,-18" fill="#2EC4B6" fill-opacity="0.85"/>
+    <circle cx="0" cy="0" r="14" fill="#F4EFE6"/>
+    <line x1="0" y1="-54" x2="0" y2="54" stroke="#D4A359" stroke-width="2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#D4A359" stroke-width="2"/>
+  </g>
+  <!-- Enlarged Optical Reticle -->
+  <g transform="translate(1485, 255)">
+    <circle cx="0" cy="0" r="46" fill="#2EC4B6" fill-opacity="0.18" stroke="url(#goldGrad)" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#7CEEE2" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#F1CF85" stroke-width="2"/>
+    <line x1="-54" y1="0" x2="-34" y2="0" stroke="#D4A359" stroke-width="2"/>
+    <line x1="34" y1="0" x2="54" y2="0" stroke="#D4A359" stroke-width="2"/>
+    <line x1="0" y1="-54" x2="0" y2="-34" stroke="#D4A359" stroke-width="2"/>
+    <line x1="0" y1="34" x2="0" y2="54" stroke="#D4A359" stroke-width="2"/>
+  </g>
+
+  <!-- Color Palette -->
+  <text x="1236" y="402" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">OFFICIAL COLOR PALETTE</text>
+  <g transform="translate(1236, 418)" font-family="DejaVu Sans Mono, monospace" font-size="13">
+    <rect x="0" y="0" width="46" height="34" rx="5" fill="#0E4D64" stroke="#1B263B"/>
+    <text x="58" y="15" font-weight="bold" fill="#1B263B">Deep Sea Teal</text>
+    <text x="58" y="31" fill="#5B636E">#0E4D64 | Cloak Primary</text>
+
+    <rect x="0" y="46" width="46" height="34" rx="5" fill="#2EC4B6" stroke="#1B263B"/>
+    <text x="58" y="61" font-weight="bold" fill="#1B263B">Horizon Cyan</text>
+    <text x="58" y="77" fill="#5B636E">#2EC4B6 | Optics &amp; Lining</text>
+
+    <rect x="0" y="92" width="46" height="34" rx="5" fill="#D4A359" stroke="#1B263B"/>
+    <text x="58" y="107" font-weight="bold" fill="#1B263B">Lantern Gold</text>
+    <text x="58" y="123" fill="#5B636E">#D4A359 | Brass &amp; Trim</text>
+
+    <rect x="0" y="138" width="46" height="34" rx="5" fill="#F4EFE6" stroke="#1B263B"/>
+    <text x="58" y="153" font-weight="bold" fill="#1B263B">Sea-Foam Ivory</text>
+    <text x="58" y="169" fill="#5B636E">#F4EFE6 | Inner Tunic</text>
+
+    <rect x="0" y="184" width="46" height="34" rx="5" fill="#1B263B" stroke="#1B263B"/>
+    <text x="58" y="199" font-weight="bold" fill="#1B263B">Midnight Slate</text>
+    <text x="58" y="215" fill="#5B636E">#1B263B | Hair &amp; Boots</text>
+  </g>
+
+  <!-- Craft Adaptation Spec Box -->
+  <text x="1236" y="672" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0E4D64">MERCHANDISE ADAPTATION RULES</text>
+  <rect x="1236" y="684" width="338" height="140" rx="8" fill="#F8F5EE" stroke="#C8C0AE" stroke-width="1.5"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="11.8" fill="#2A343E">
+    <text x="1250" y="710">1. Proportions: 6.5 heads (hero), 2.5 heads (chibi).</text>
+    <text x="1250" y="734">2. Silhouette hooks: twin-tail cloak + hex lantern.</text>
+    <text x="1250" y="758">3. Metal relief min line width: 0.65 mm (Au/Ag).</text>
+    <text x="1250" y="782">4. Wood carving min edge: 4.0 mm (vertical grain).</text>
+    <text x="1250" y="806">5. Keep optical lens unobstructed in all angles.</text>
+  </g>
+
+  <!-- Mandatory Compliance Footer -->
+  <rect x="0" y="846" width="1600" height="54" fill="#102533"/>
+  <text x="28" y="878" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#D9E6EC">Original Studio Creation (Clean Room) | Commercial Licensing &amp; Media</text>
+  <text x="1572" y="878" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#F1CF85">Public Heritage Notice: Traditional maritime folklore prototypes and religious site names are public heritage and are not claimed as exclusive IP.</text>
+</svg>

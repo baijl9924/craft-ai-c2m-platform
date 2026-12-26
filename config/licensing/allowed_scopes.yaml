@@ -1,0 +1,77 @@
+# Cultural Pattern Licensing & Usage Scope Policy
+# Editable by non-programmers: add or update approved authorization sources and
+# commercial usage scopes below. The backend validates every pattern submission
+# against this file before allowing ingestion into the Pattern Resource Library.
+
+version: "1.0"
+policy_owner: "Craft AI Co-Creation Platform — IP & Compliance Desk"
+
+mandatory_fields:
+  - authorization_source
+  - usage_scope
+
+folklore_disclaimer: >-
+  Non-Exclusive Cultural Heritage Notice: Traditional maritime folklore motifs,
+  classical regional patterns, and guardian archetypes are shared cultural
+  heritage. This asset provides original derivative styling only and makes no
+  claim of exclusive ownership over public-domain folklore or intangible
+  cultural heritage symbols.
+
+allowed_authorization_sources:
+  public_domain_folklore:
+    label: "Public Domain Regional Folklore"
+    description: "Traditional motifs documented in public domain heritage archives (>70 years)."
+    requires_attribution: true
+    requires_folklore_disclaimer: true
+  municipal_archive_open_license:
+    label: "Municipal Cultural Archive Open License"
+    description: "Digitized museum or regional archive patterns released under open heritage terms."
+    requires_attribution: true
+    requires_folklore_disclaimer: true
+  artisan_guild_authorized:
+    label: "Artisan Guild Written Authorization"
+    description: "Pattern explicitly authorized by a participating craft guild or master studio."
+    requires_attribution: true
+    requires_folklore_disclaimer: false
+  original_commissioned_work:
+    label: "Original Commissioned Derivative Work"
+    description: "100% original pattern created under work-for-hire or signed designer release."
+    requires_attribution: true
+    requires_folklore_disclaimer: false
+  creative_commons_by_sa:
+    label: "Creative Commons Attribution-ShareAlike (CC BY-SA 4.0)"
+    description: "Open-licensed visual motif with attribution and share-alike compliance."
+    requires_attribution: true
+    requires_folklore_disclaimer: false
+
+allowed_usage_scopes:
+  commercial_c2m_jewelry:
+    label: "Commercial C2M Gold & Jewelry Production"
+    description: "Permitted for AI-assisted co-creation, casting, chasing, and C2M jewelry sales."
+    derivatives_allowed: true
+  commercial_c2m_furniture:
+    label: "Commercial C2M Classical Hardwood Furniture"
+    description: "Permitted for relief carving, fretwork lattice, inlay, and C2M furniture sales."
+    derivatives_allowed: true
+  commercial_c2m_apparel:
+    label: "Commercial C2M Footwear & Apparel"
+    description: "Permitted for jacquard weaving, embroidery, sole tread patterns, and print merch."
+    derivatives_allowed: true
+  cultural_ip_derivative:
+    label: "Cultural IP Content & Merchandise Derivatives"
+    description: "Permitted for short-drama storyboards, digital collectibles, and licensed IP merch."
+    derivatives_allowed: true
+  global_cross_border_merchandise:
+    label: "Global Cross-Border Independent Storefront Merchandise"
+    description: "Cleared for international export packaging, product photography, and global retail."
+    derivatives_allowed: true
+  exhibition_educational_only:
+    label: "Exhibition & Educational Reference Only"
+    description: "Non-commercial display, design training, and cultural documentation only."
+    derivatives_allowed: false
+
+prohibited_sources:
+  - unverified_web_scrape
+  - unknown
+  - restricted_third_party
+  - copyrighted_commercial_brand

@@ -1,0 +1,386 @@
+{
+  "episode_id": "HC-EP01-PILOT",
+  "title": "Harbor of Craft: Dawn Loom & Tide Bell",
+  "resolution": "1280x720",
+  "fps": 24,
+  "duration_seconds": 21.0,
+  "total_duration_sec": 21.0,
+  "total_frames": 504,
+  "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+  "scenes": [
+    {
+      "shot_number": 1,
+      "scene_id": "SC-01",
+      "title_en": "Dawn Over the Craft Harbor",
+      "title_zh": "晨启匠海",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "duration_sec": 3.5,
+      "frame_start": 0,
+      "frame_end": 84,
+      "source_asset": "dual_guardians_poster.png",
+      "secondary_asset": null,
+      "camera_motion": "zoom_in",
+      "character_pose": "dual_stance_dawn",
+      "subtitle_en": "At first light over the coastal workshops, craft awakens before the tide.",
+      "subtitle_zh": "晨光初落海畔工坊，百工已在潮起之前苏醒。",
+      "voiceover_cue": {
+        "audio_cue": "Warm harbor tide wash + pentatonic chime opening chord (D major pentatonic).",
+        "cadence_window_sec": [
+          0.35,
+          3.15
+        ],
+        "pentatonic_root_hz": 293.66
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 2,
+      "scene_id": "SC-02",
+      "title_en": "Mingwang: Sighting the Horizon",
+      "title_zh": "明望：望海测度",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "duration_sec": 3.5,
+      "frame_start": 84,
+      "frame_end": 168,
+      "source_asset": "mingwang_turnaround.png",
+      "secondary_asset": null,
+      "camera_motion": "pan_focus_left_to_right",
+      "character_pose": "horizon_scouting",
+      "subtitle_en": "Mingwang lifts the horizon lantern, tracing fine proportions across the mist.",
+      "subtitle_zh": "明望举起望海提灯，在薄雾间校准器物远景与尺度。",
+      "voiceover_cue": {
+        "audio_cue": "Bright high chime melody + subtle lantern beacon shimmer.",
+        "cadence_window_sec": [
+          3.85,
+          6.65
+        ],
+        "pentatonic_root_hz": 329.63
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 3,
+      "scene_id": "SC-03",
+      "title_en": "Qingwen: Echo of the Tide Bell",
+      "title_zh": "清闻：聆潮辨音",
+      "start_sec": 7.0,
+      "end_sec": 10.5,
+      "duration_sec": 3.5,
+      "frame_start": 168,
+      "frame_end": 252,
+      "source_asset": "qingwen_turnaround.png",
+      "secondary_asset": null,
+      "camera_motion": "pan_focus_left_to_right",
+      "character_pose": "tide_echo_listening",
+      "subtitle_en": "Qingwen tunes the bronze tide bell, hearing every chisel stroke and loom beat.",
+      "subtitle_zh": "清闻轻拂青铜潮钟，聆听每一道凿音与织机节拍。",
+      "voiceover_cue": {
+        "audio_cue": "Resonant cast-bronze bell overtone + rising jade arpeggio.",
+        "cadence_window_sec": [
+          7.35,
+          10.15
+        ],
+        "pentatonic_root_hz": 369.99
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 4,
+      "scene_id": "SC-04",
+      "title_en": "Inside the Coastal Guild Studio",
+      "title_zh": "工坊实景：金工与木作",
+      "start_sec": 10.5,
+      "end_sec": 14.0,
+      "duration_sec": 3.5,
+      "frame_start": 252,
+      "frame_end": 336,
+      "source_asset": "coastal_workshop_bg.png",
+      "secondary_asset": null,
+      "camera_motion": "wide_pan",
+      "character_pose": "workshop_panorama",
+      "subtitle_en": "From goldsmith filigree to mortise-and-tenon timber, digital concepts meet workshop craft.",
+      "subtitle_zh": "从花丝金工到榫卯木雕，数字创意在此汇入真实工艺。",
+      "voiceover_cue": {
+        "audio_cue": "Steady rhythmic craft cadence + warm lower wooden marimba pulse.",
+        "cadence_window_sec": [
+          10.85,
+          13.65
+        ],
+        "pentatonic_root_hz": 440.0
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 5,
+      "scene_id": "SC-05",
+      "title_en": "From Story to Verified Editions",
+      "title_zh": "可制造性衍生：金饰与硬木",
+      "start_sec": 14.0,
+      "end_sec": 17.5,
+      "duration_sec": 3.5,
+      "frame_start": 336,
+      "frame_end": 420,
+      "source_asset": "merch_pendant_concept.png",
+      "secondary_asset": "merch_woodcarving_concept.png",
+      "camera_motion": "split_merch_showcase",
+      "character_pose": "derivative_spec_pair",
+      "subtitle_en": "Verified tolerances turn original stories into numbered gold pendants and hardwood editions.",
+      "subtitle_zh": "经由可制造性校验，原创角色化作编号金饰与硬木典藏。",
+      "voiceover_cue": {
+        "audio_cue": "Bright harmonic swell linking metallic bell shimmer and warm wood tone.",
+        "cadence_window_sec": [
+          14.35,
+          17.15
+        ],
+        "pentatonic_root_hz": 493.88
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 6,
+      "scene_id": "SC-06",
+      "title_en": "Harbor of Craft: Original IP & Shared Heritage",
+      "title_zh": "匠海守望：原创守正与公共文脉",
+      "start_sec": 17.5,
+      "end_sec": 21.0,
+      "duration_sec": 3.5,
+      "frame_start": 420,
+      "frame_end": 504,
+      "source_asset": "dual_guardians_poster.png",
+      "secondary_asset": null,
+      "camera_motion": "zoom_out_endcard",
+      "character_pose": "finale_lockup",
+      "subtitle_en": "Harbor of Craft. Original studio characters; traditional maritime folklore remains shared heritage.",
+      "subtitle_zh": "匠海守望。原创角色设计受权保护，传统海洋民俗原型属公共文化遗产。",
+      "voiceover_cue": {
+        "audio_cue": "Final resolving pentatonic cadence + soft lingering bronze bell decay.",
+        "cadence_window_sec": [
+          17.85,
+          20.65
+        ],
+        "pentatonic_root_hz": 293.66
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_number": 1,
+      "scene_id": "SC-01",
+      "title_en": "Dawn Over the Craft Harbor",
+      "title_zh": "晨启匠海",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "duration_sec": 3.5,
+      "frame_start": 0,
+      "frame_end": 84,
+      "source_asset": "dual_guardians_poster.png",
+      "secondary_asset": null,
+      "camera_motion": "zoom_in",
+      "character_pose": "dual_stance_dawn",
+      "subtitle_en": "At first light over the coastal workshops, craft awakens before the tide.",
+      "subtitle_zh": "晨光初落海畔工坊，百工已在潮起之前苏醒。",
+      "voiceover_cue": {
+        "audio_cue": "Warm harbor tide wash + pentatonic chime opening chord (D major pentatonic).",
+        "cadence_window_sec": [
+          0.35,
+          3.15
+        ],
+        "pentatonic_root_hz": 293.66
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 2,
+      "scene_id": "SC-02",
+      "title_en": "Mingwang: Sighting the Horizon",
+      "title_zh": "明望：望海测度",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "duration_sec": 3.5,
+      "frame_start": 84,
+      "frame_end": 168,
+      "source_asset": "mingwang_turnaround.png",
+      "secondary_asset": null,
+      "camera_motion": "pan_focus_left_to_right",
+      "character_pose": "horizon_scouting",
+      "subtitle_en": "Mingwang lifts the horizon lantern, tracing fine proportions across the mist.",
+      "subtitle_zh": "明望举起望海提灯，在薄雾间校准器物远景与尺度。",
+      "voiceover_cue": {
+        "audio_cue": "Bright high chime melody + subtle lantern beacon shimmer.",
+        "cadence_window_sec": [
+          3.85,
+          6.65
+        ],
+        "pentatonic_root_hz": 329.63
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 3,
+      "scene_id": "SC-03",
+      "title_en": "Qingwen: Echo of the Tide Bell",
+      "title_zh": "清闻：聆潮辨音",
+      "start_sec": 7.0,
+      "end_sec": 10.5,
+      "duration_sec": 3.5,
+      "frame_start": 168,
+      "frame_end": 252,
+      "source_asset": "qingwen_turnaround.png",
+      "secondary_asset": null,
+      "camera_motion": "pan_focus_left_to_right",
+      "character_pose": "tide_echo_listening",
+      "subtitle_en": "Qingwen tunes the bronze tide bell, hearing every chisel stroke and loom beat.",
+      "subtitle_zh": "清闻轻拂青铜潮钟，聆听每一道凿音与织机节拍。",
+      "voiceover_cue": {
+        "audio_cue": "Resonant cast-bronze bell overtone + rising jade arpeggio.",
+        "cadence_window_sec": [
+          7.35,
+          10.15
+        ],
+        "pentatonic_root_hz": 369.99
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 4,
+      "scene_id": "SC-04",
+      "title_en": "Inside the Coastal Guild Studio",
+      "title_zh": "工坊实景：金工与木作",
+      "start_sec": 10.5,
+      "end_sec": 14.0,
+      "duration_sec": 3.5,
+      "frame_start": 252,
+      "frame_end": 336,
+      "source_asset": "coastal_workshop_bg.png",
+      "secondary_asset": null,
+      "camera_motion": "wide_pan",
+      "character_pose": "workshop_panorama",
+      "subtitle_en": "From goldsmith filigree to mortise-and-tenon timber, digital concepts meet workshop craft.",
+      "subtitle_zh": "从花丝金工到榫卯木雕，数字创意在此汇入真实工艺。",
+      "voiceover_cue": {
+        "audio_cue": "Steady rhythmic craft cadence + warm lower wooden marimba pulse.",
+        "cadence_window_sec": [
+          10.85,
+          13.65
+        ],
+        "pentatonic_root_hz": 440.0
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 5,
+      "scene_id": "SC-05",
+      "title_en": "From Story to Verified Editions",
+      "title_zh": "可制造性衍生：金饰与硬木",
+      "start_sec": 14.0,
+      "end_sec": 17.5,
+      "duration_sec": 3.5,
+      "frame_start": 336,
+      "frame_end": 420,
+      "source_asset": "merch_pendant_concept.png",
+      "secondary_asset": "merch_woodcarving_concept.png",
+      "camera_motion": "split_merch_showcase",
+      "character_pose": "derivative_spec_pair",
+      "subtitle_en": "Verified tolerances turn original stories into numbered gold pendants and hardwood editions.",
+      "subtitle_zh": "经由可制造性校验，原创角色化作编号金饰与硬木典藏。",
+      "voiceover_cue": {
+        "audio_cue": "Bright harmonic swell linking metallic bell shimmer and warm wood tone.",
+        "cadence_window_sec": [
+          14.35,
+          17.15
+        ],
+        "pentatonic_root_hz": 493.88
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    },
+    {
+      "shot_number": 6,
+      "scene_id": "SC-06",
+      "title_en": "Harbor of Craft: Original IP & Shared Heritage",
+      "title_zh": "匠海守望：原创守正与公共文脉",
+      "start_sec": 17.5,
+      "end_sec": 21.0,
+      "duration_sec": 3.5,
+      "frame_start": 420,
+      "frame_end": 504,
+      "source_asset": "dual_guardians_poster.png",
+      "secondary_asset": null,
+      "camera_motion": "zoom_out_endcard",
+      "character_pose": "finale_lockup",
+      "subtitle_en": "Harbor of Craft. Original studio characters; traditional maritime folklore remains shared heritage.",
+      "subtitle_zh": "匠海守望。原创角色设计受权保护，传统海洋民俗原型属公共文化遗产。",
+      "voiceover_cue": {
+        "audio_cue": "Final resolving pentatonic cadence + soft lingering bronze bell decay.",
+        "cadence_window_sec": [
+          17.85,
+          20.65
+        ],
+        "pentatonic_root_hz": 293.66
+      },
+      "authenticity_flags": {
+        "ai_assisted_synthesis": true,
+        "watermark_visible": true,
+        "watermark_text": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+        "heritage_disclaimer_verified": true
+      }
+    }
+  ]
+}

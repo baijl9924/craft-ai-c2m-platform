@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "studio_namespace": "harbor-of-craft-clean-room",
+  "authorization_policy": "Original Studio Creation - Clean Room",
+  "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+  "characters": [
+    {
+      "id": "mingwang",
+      "name_en": "Mingwang",
+      "name_zh": "明望",
+      "archetype": "Far-Sighted Coastal Horizon Scout",
+      "motif": "Cyan-gold lantern optics and twin-tail wind-cloak",
+      "palette": [
+        "#0E4D64",
+        "#2EC4B6",
+        "#D4A359",
+        "#F4EFE6",
+        "#1B263B"
+      ],
+      "primary_asset_id": "IP-CHAR-01"
+    },
+    {
+      "id": "qingwen",
+      "name_en": "Qingwen",
+      "name_zh": "清闻",
+      "archetype": "Far-Hearing Tide Echo Listener",
+      "motif": "Bronze-jade spiral acoustic shell and wave-scroll attire",
+      "palette": [
+        "#1E5F52",
+        "#4DB6AC",
+        "#B07D4F",
+        "#E6D5B8",
+        "#22303C"
+      ],
+      "primary_asset_id": "IP-CHAR-02"
+    }
+  ],
+  "assets": [
+    {
+      "id": "IP-CHAR-01",
+      "title": "Mingwang (明望) Character Design Turnaround Sheet",
+      "character_refs": [
+        "mingwang"
+      ],
+      "asset_type": "character_turnaround",
+      "svg_file": "mingwang_turnaround.svg",
+      "png_file": "mingwang_turnaround.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "short_drama_production",
+        "derivative_merchandising",
+        "licensing_pitch",
+        "digital_exhibition"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "da875911045c95ec87b273f7a88975680fc2f3b1937c834adf46ec2761e06def",
+      "png_sha256": "464093ae63278b5b4476b72122acff2d7bf3d4476994f6c75788d5c783af901c",
+      "svg_bytes": 22550,
+      "png_bytes": 323470
+    },
+    {
+      "id": "IP-CHAR-02",
+      "title": "Qingwen (清闻) Character Design Turnaround Sheet",
+      "character_refs": [
+        "qingwen"
+      ],
+      "asset_type": "character_turnaround",
+      "svg_file": "qingwen_turnaround.svg",
+      "png_file": "qingwen_turnaround.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "short_drama_production",
+        "derivative_merchandising",
+        "licensing_pitch",
+        "digital_exhibition"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "c27eed124d2ade2a239114080175c820b384ebe65c09dc7735c7f3a2a9ff144c",
+      "png_sha256": "2cf919b6e6b965edb1001d5c0723fa9170d01c8042c7d5c0d6aabe9943ffadf7",
+      "svg_bytes": 20901,
+      "png_bytes": 290023
+    },
+    {
+      "id": "IP-KEY-01",
+      "title": "Harbor of Craft Dual Guardians Key Visual Poster",
+      "character_refs": [
+        "mingwang",
+        "qingwen"
+      ],
+      "asset_type": "key_visual_poster",
+      "svg_file": "dual_guardians_poster.svg",
+      "png_file": "dual_guardians_poster.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "short_drama_production",
+        "promotional_media",
+        "licensing_pitch",
+        "packaging_key_art"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "22ab0a86901e6b4947a03a3a6ed9fa55f22ebcd548d3a711993c5ce3690db70e",
+      "png_sha256": "0577a0054fea44ca497fec68393ee39d10fa310f0c4880eadf4ed63e0ac3b52f",
+      "svg_bytes": 13818,
+      "png_bytes": 328605
+    },
+    {
+      "id": "IP-ENV-01",
+      "title": "Coastal Craft Guild Workshop Panoramic Background",
+      "character_refs": [
+        "mingwang",
+        "qingwen"
+      ],
+      "asset_type": "environment_background",
+      "svg_file": "coastal_workshop_bg.svg",
+      "png_file": "coastal_workshop_bg.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "short_drama_production",
+        "digital_exhibition",
+        "storyboard_layout"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "c23673d0da1587a8abc9c1ae76c3a6742ebe7e696521cddd0b8c6dc019f3b46d",
+      "png_sha256": "4e5ab0524fe6c8a7ef45281e0e1744e5671a7cab6cf2e4d74d26b2bd20437970",
+      "svg_bytes": 10057,
+      "png_bytes": 132542
+    },
+    {
+      "id": "IP-MERCH-01",
+      "title": "Dual-Guardian Reversible Gold & Silver Pendant Concept",
+      "character_refs": [
+        "mingwang",
+        "qingwen"
+      ],
+      "asset_type": "merchandise_spec_jewelry",
+      "svg_file": "merch_pendant_concept.svg",
+      "png_file": "merch_pendant_concept.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "derivative_merchandising",
+        "factory_prototyping",
+        "licensing_pitch"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "13faaae0fadb4ef4d2fcf920dffe54caed00b4b1e2f67a6182909f4753de8cd1",
+      "png_sha256": "ab7cdfc5d9fc4858c72a787b7b6b071bf65b96fc63050aba544eb43d5f109d8a",
+      "svg_bytes": 11556,
+      "png_bytes": 239729
+    },
+    {
+      "id": "IP-MERCH-02",
+      "title": "Paired Hardwood Guardian Figurines & Wave Plinth Concept",
+      "character_refs": [
+        "mingwang",
+        "qingwen"
+      ],
+      "asset_type": "merchandise_spec_hardwood",
+      "svg_file": "merch_woodcarving_concept.svg",
+      "png_file": "merch_woodcarving_concept.png",
+      "dimensions": "1600x900",
+      "authorization_source": "Original Studio Creation - Clean Room",
+      "usage_scope": [
+        "derivative_merchandising",
+        "factory_prototyping",
+        "licensing_pitch"
+      ],
+      "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+      "sha256": "792fad44ae6b79605821af60ae7c898f662ffb9a4a7ba9299419f0708888ed14",
+      "png_sha256": "72cc672c7eb87ed482bcfa5fe2b3766c9b77666b56bd4ad84d8f7f9f47e570b3",
+      "svg_bytes": 13636,
+      "png_bytes": 227855
+    }
+  ]
+}

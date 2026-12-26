@@ -1,0 +1,160 @@
+# Gold & Jewelry Manufacturability Craft Rules
+# Maintainable by non-programmers (master jewelers, CAD supervisors, FDEs).
+# Severity levels:
+#   - critical -> verdict becomes "not_manufacturable"
+#   - major    -> verdict becomes "needs_revision" (unless a critical rule also failed)
+
+version: "1.0"
+industry_cluster: "gold_jewelry"
+default_studio_id: "studio_gold_alpha"
+craft_domain_notes: >-
+  Rules encode lost-wax investment casting, stone prong setting, traditional
+  chasing/repousse, filigree soldering, and statutory hallmarking tolerances
+  for 14K-24K gold and sterling silver jewelry.
+
+rules:
+  - rule_id: "JWL-001"
+    name: "Minimum Casting Wall Thickness"
+    category: "structural_casting"
+    checks:
+      - severity: "critical"
+        field: "wall_thickness_mm"
+        operator: "lt"
+        threshold: 0.50
+        where: "Primary structural shell / shank wall"
+        reason: "Wall thickness ({measured} mm) is below the 0.50 mm lost-wax casting floor; molten gold will suffer cold shuts, porosity, or collapse during investment burn-out."
+        modification: "Increase minimum structural wall thickness to at least 0.80 mm (0.90 mm recommended for 24K pure gold)."
+      - severity: "major"
+        field: "wall_thickness_mm"
+        operator: "lt"
+        threshold: 0.80
+        where: "Secondary shell / ring band wall"
+        reason: "Wall thickness ({measured} mm) is between 0.50 mm and 0.80 mm, creating high deformation risk during polishing and daily wear."
+        modification: "Thicken the wall section to >= 0.80 mm or add internal reinforcing ribs along the inner gallery."
+
+  - rule_id: "JWL-002"
+    name: "Gemstone Prong Setting Count vs. Carat Weight"
+    category: "stone_setting"
+    checks:
+      - severity: "critical"
+        when:
+          - field: "stone_carat"
+            operator: "gte"
+            threshold: 0.50
+        field: "prong_count"
+        operator: "lt"
+        threshold: 4
+        where: "Center stone basket / prong gallery"
+        reason: "A {stone_carat} ct center stone with only {measured} prong(s) cannot maintain three-axis retention and will dislodge under light impact."
+        modification: "Increase setting to at least 4 prongs (6 prongs recommended for stones >= 1.50 ct) or convert to a full bezel seat."
+      - severity: "major"
+        when:
+          - field: "stone_carat"
+            operator: "gte"
+            threshold: 1.50
+        field: "prong_count"
+        operator: "lt"
+        threshold: 6
+        where: "Heavy center stone prong basket"
+        reason: "A {stone_carat} ct stone supported by {measured} prongs has elevated single-prong shear exposure."
+        modification: "Upgrade basket geometry to a 6-prong cathedral or double-claw gallery."
+
+  - rule_id: "JWL-003"
+    name: "Undercut Casting Release Angle"
+    category: "mold_casting"
+    checks:
+      - severity: "critical"
+        field: "undercut_angle_deg"
+        operator: "gt"
+        threshold: 60.0
+        where: "Interior cavity / recessed undercut"
+        reason: "Deep blind undercut angle ({measured} deg > 60 deg) traps investment plaster and prevents clean wax/rubber mold release and sprue venting."
+        modification: "Reduce undercut angle to <= 45 deg, open a rear vent gallery, or split the piece into two separately cast sub-components."
+      - severity: "major"
+        field: "undercut_angle_deg"
+        operator: "gt"
+        threshold: 45.0
+        where: "Recessed relief undercut"
+        reason: "Undercut angle ({measured} deg) exceeds standard 45 deg single-piece casting tolerance and increases investment chipping."
+        modification: "Add draft taper to bring undercut <= 45 deg or plan two-part casting with post-cast laser welding."
+
+  - rule_id: "JWL-004"
+    name: "Unsupported Filigree Wire Span"
+    category: "filigree_craft"
+    checks:
+      - severity: "critical"
+        field: "filigree_span_mm"
+        operator: "gt"
+        threshold: 12.0
+        where: "Openwork filigree bridge"
+        reason: "Unsupported filigree span ({measured} mm > 12.0 mm) sags during wax treeing and fractures under centrifugal casting pressure."
+        modification: "Insert concealed structural tie-bars every <= 8.0 mm or switch to hand-soldered drawn wire assembly after frame casting."
+      - severity: "major"
+        field: "filigree_span_mm"
+        operator: "gt"
+        threshold: 8.0
+        where: "Openwork filigree lattice"
+        reason: "Filigree span ({measured} mm) exceeds 8.0 mm recommended span for crisp casting flow."
+        modification: "Add a subtle bridge connector or thicken filigree wire diameter to >= 0.85 mm across the span."
+
+  - rule_id: "JWL-005"
+    name: "Mandatory Hallmark & Purity Stamp Pad"
+    category: "regulatory_finishing"
+    checks:
+      - severity: "major"
+        field: "hallmark_area_mm2"
+        operator: "lt"
+        threshold: 4.0
+        where: "Inner ring shank / pendant reverse stamp zone"
+        reason: "Flat hallmark pad area ({measured} mm^2) is smaller than the 4.0 mm^2 minimum needed for legible purity and studio maker stamps."
+        modification: "Reserve a flat >= 4.0 mm^2 (e.g., 2.5 mm x 1.6 mm) stamp pad on the inner shank or reverse bail."
+
+  - rule_id: "JWL-006"
+    name: "Chasing / Repousse Relief Depth vs. Base Wall"
+    category: "surface_chasing"
+    checks:
+      - severity: "critical"
+        computed: "chasing_depth_ratio"
+        operator: "gt"
+        threshold: 0.70
+        where: "Chased / embossed relief surface"
+        reason: "Chasing relief depth consumes {measured_pct}% of base wall thickness (> 70% limit), causing punch perforation or brittle thin spots."
+        modification: "Reduce chasing relief depth to <= 50% of wall thickness or thicken the base metal plate before embossing."
+      - severity: "major"
+        computed: "chasing_depth_ratio"
+        operator: "gt"
+        threshold: 0.50
+        where: "Embossed motif crest"
+        reason: "Chasing relief depth reaches {measured_pct}% of base wall (> 50% best-practice threshold), requiring extra annealing cycles."
+        modification: "Keep chasing depth <= 50% of base wall thickness or specify stepped two-stage annealing."
+
+equipment_rules:
+  - rule_id: "JWL-EQ-001"
+    name: "Wax Printer Minimum Feature Resolution"
+    severity: "critical"
+    concept_field: "min_feature_mm"
+    equipment_field: "wax_printer_min_feature_mm"
+    operator: "lt"
+    where: "Micro-engraved surface details"
+    reason: "Requested micro-detail ({measured} mm) is finer than the assigned studio wax printer floor ({limit} mm)."
+    modification: "Scale up fine relief lines to >= {limit} mm or hand-engrave post-casting."
+
+  - rule_id: "JWL-EQ-002"
+    name: "Casting Flask Envelope Limit"
+    severity: "critical"
+    concept_field: "max_dimension_mm"
+    equipment_field: "max_casting_flask_mm"
+    operator: "gt"
+    where: "Overall outer silhouette"
+    reason: "Overall part dimension ({measured} mm) exceeds studio casting flask envelope ({limit} mm)."
+    modification: "Reduce single-piece dimension to <= {limit} mm or split into hinged/modular segments."
+
+  - rule_id: "JWL-EQ-003"
+    name: "Laser Welder Availability for Multi-Part Assembly"
+    severity: "major"
+    concept_field: "requires_laser_welding"
+    equipment_field: "laser_welder_available"
+    operator: "requires_true"
+    where: "Multi-part assembly seam"
+    reason: "Concept specifies precision laser welding, which is not available on the selected studio equipment profile."
+    modification: "Reassign work order to a laser-equipped studio (e.g., studio_gold_alpha) or redesign seam for torch soldering."

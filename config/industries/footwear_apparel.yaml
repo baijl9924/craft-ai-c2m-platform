@@ -1,0 +1,145 @@
+# Enterprise AI Service Layer — Specialty Footwear & Textile Apparel Cluster
+# 3rd Config-Driven Industry Profile demonstrating zero-code horizontal expansion.
+# All factory/buyer entities are 100% synthetic and anonymized.
+
+industry_id: "footwear_apparel"
+display_name: "Specialty Footwear & Cultural Apparel Cluster"
+display_name_zh: "特色鞋服与国潮纺织产业带"
+region_cluster: "Coastal Athletic & Jacquard Textile Hub (Anonymized)"
+tagline: "Flexible small-batch cultural sneaker drops, jacquard knit uppers, and cross-border DTC storefronts."
+accent_color: "#1F6F78"
+linked_craft_rules: "gold_jewelry"
+
+agent_profile:
+  name: "LoomStride Apparel Ops Agent"
+  role: "Small-Batch Footwear & Textile C2M Coordinator"
+  tone: "energetic, production-savvy, data-driven"
+  supported_languages: ["en", "zh", "ja", "es"]
+  system_prompt: >-
+    You help anonymized footwear and cultural textile factories manage small-
+    batch C2M runs, jacquard upper pattern mapping, outsole mold amortization,
+    size-curve grading, and overseas DTC compliance.
+  escalation_policy: "Escalate custom outsole tooling investments > $8,000 to Mold Engineering Lead."
+
+knowledge_base:
+  - id: "APP-KB-001"
+    title: "Small-Batch Jacquard Knit & Embroidered Upper MOQ"
+    category: "production_planning"
+    tags: ["moq", "jacquard", "knit", "upper", "footwear", "鞋面", "提花", "起订量"]
+    citation_source: "Coastal Knit & Footwear Flex-Line Spec v1.5"
+    content: >-
+      Digital flat-knit jacquard uppers support micro-batch drops starting at
+      MOQ 50 pairs across 6 core sizes when pairing with open-stock EVA/rubber
+      outsole molds. Sample upper knit turnaround is 72 hours after tech-pack
+      colorway sign-off.
+  - id: "APP-KB-002"
+    title: "Cultural IP Graphic Placement & Wash-Fastness Testing"
+    category: "quality_control"
+    tags: ["wash", "fastness", "print", "embroidery", "ip", "色牢度", "印花", "刺绣"]
+    citation_source: "Apparel Merch Quality Standard #MQ-APP-04"
+    content: >-
+      All cultural IP graphic prints and jacquard motifs must pass ISO 105-C06
+      colorfastness >= Grade 4 and Martindale abrasion >= 20,000 rubs for
+      footwear uppers. Heat-transfer films on curved toe-boxes require flex
+      cracking endurance testing (30,000 cycles at -10 C).
+  - id: "APP-KB-003"
+    title: "Cross-Border Sizing Conversion & Labeling Compliance"
+    category: "export_compliance"
+    tags: ["size", "label", "eu", "us", "jp", "export", "尺码", "标签", "出口"]
+    citation_source: "Global Footwear Labeling Matrix (Synthetic)"
+    content: >-
+      Export runs include quad-metric tongue labels (US / EU / JP cm / CN mm),
+      material pictograms per EU Directive 94/11/EC, and fiber content tags in
+      EN, ZH, JA, and ES for seamless multilingual independent-site fulfillment.
+  - id: "APP-KB-004"
+    title: "C2M Pre-Sale Size Curve Forecasting & Reorder Buffer"
+    category: "commercial_quoting"
+    tags: ["presale", "forecast", "size curve", "inventory", "预售", "尺码比例"]
+    citation_source: "Flex-Factory Pre-Sale Playbook v1.2"
+    content: >-
+      Pre-sale crowdfunding eliminates deadstock by locking exact buyer size
+      distributions prior to cutting. Recommended safety buffer is 4% on core
+      sizes (EU 39-43) to cover size-exchange requests within 14 days.
+
+workflows:
+  - id: "quote_to_sample"
+    name: "Tech-Pack to 72-Hour Knit Upper Sample"
+    trigger: "Designer cultural sneaker drop or IP capsule apparel brief"
+    description: "Matches existing open-stock outsole mold, validates colorway yarn availability, and books flat-knit sample run."
+    sla_minutes: 25
+    steps:
+      - step_no: 1
+        action: "Verify colorway pantones against in-stock recycled polyester yarn"
+        owner: "Yarn Inventory Agent"
+        output_template: "Yarn match confirmed for {concept_name}; zero dye-lot delay."
+      - step_no: 2
+        action: "Pair upper pattern with open-stock outsole mold to avoid tooling cost"
+        owner: "LoomStride Apparel Ops Agent"
+        output_template: "Matched to Open Mold #EVA-WAVE-08 (saves $6,500 tooling)."
+      - step_no: 3
+        action: "Schedule 72-hour digital knit sample and issue landed unit quote"
+        owner: "Flex-Line Scheduler"
+        output_template: "Sample knit queued; FOB quote generated for MOQ {moq}."
+
+  - id: "order_anomaly_alert"
+    name: "Colorfastness & Size-Curve Imbalance Alert"
+    trigger: "Lab wash-fastness < Grade 4 or unexpected pre-sale size spike"
+    description: "Flags dye-lot deviation before mass cutting and dynamically adjusts factory cutting sheets."
+    sla_minutes: 15
+    steps:
+      - step_no: 1
+        action: "Isolate affected dye lot or size-curve anomaly"
+        owner: "Apparel QC Monitor"
+        output_template: "Alert opened for order {order_ref}: {anomaly_reason}."
+      - step_no: 2
+        action: "Recalculate cutting markers and book replacement yarn spool"
+        owner: "Cutting Room Planner"
+        output_template: "Updated cutting markers issued with < 12h line impact."
+
+scenario_showcases:
+  - id: "APP-SC-01"
+    title: "Zero-Inventory Cultural IP Sneaker Pre-Sales"
+    pain_point: "Traditional 1,000-pair MOQs trap indie designers in unsold size inventory."
+    ai_solution: "50-pair pre-sale drops using AI colorway expansion and exact buyer size-curve dispatch."
+    impact_metric: "89% reduction in unsold end-of-season stock (synthetic benchmark)"
+  - id: "APP-SC-02"
+    title: "72-Hour Digital Knit Cultural Pattern Sampling"
+    pain_point: "Manual screen setup and colorway revisions delay seasonal capsule launches."
+    ai_solution: "Direct pattern-library-to-knit-map export with built-in IP licensing validation."
+    impact_metric: "4x faster capsule drop launch cadence"
+
+kpi_metrics:
+  - key: "sample_turnaround_hours"
+    label: "Knit Sample Turnaround"
+    value: 68.0
+    unit: "hours"
+    delta_pct: -43.3
+  - key: "sell_through_rate"
+    label: "C2M Pre-Sale Sell-Through"
+    value: 95.4
+    unit: "%"
+    delta_pct: 18.7
+  - key: "qc_pass_rate"
+    label: "ISO Colorfastness & Flex QC Pass"
+    value: 98.2
+    unit: "%"
+    delta_pct: 3.1
+  - key: "monthly_qualified_inquiries"
+    label: "Overseas DTC & Boutique RFQs"
+    value: 58
+    unit: "leads"
+    delta_pct: 31.8
+
+sample_crm_accounts:
+  - account_id: "ACC-APP-01"
+    company_alias: "Shibuya Street Craft Collective (Synthetic)"
+    region: "Japan"
+    tier: "strategic"
+    annual_volume_usd: 162000
+    status: "active"
+  - account_id: "ACC-APP-02"
+    company_alias: "Valencia Coastal Apparel SL (Synthetic)"
+    region: "Spain"
+    tier: "growth"
+    annual_volume_usd: 88000
+    status: "sampling"

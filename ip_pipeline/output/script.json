@@ -1,0 +1,135 @@
+{
+  "pipeline_version": "1.0.0",
+  "episode_id": "HC-EP01-PILOT",
+  "series_title_en": "Harbor of Craft",
+  "series_title_zh": "匠海守望",
+  "episode_title_en": "Dawn Loom & Tide Bell",
+  "episode_title_zh": "晨织与潮钟",
+  "total_duration_sec": 21.0,
+  "authorization_source": "Original Studio Creation - Clean Room",
+  "synthetic_content_disclosure": true,
+  "watermark_label": "AI-ASSISTED SYNTHETIC REEL | ORIGINAL STUDIO IP",
+  "non_exclusive_heritage_notice": "Traditional coastal maritime folklore prototypes, shared cultural archetypes, and public religious or heritage site names belong to the public cultural commons and are NOT claimed as exclusive intellectual property. Only the original stylized character artwork, visual designs, narrative scripts, and derivative specs created in this studio clean-room package are subject to copyright and commercial licensing.",
+  "characters": [
+    {
+      "id": "mingwang",
+      "name_en": "Mingwang",
+      "name_zh": "明望",
+      "archetype": "Far-Sighted Coastal Horizon Scout",
+      "motif": "Cyan-gold lantern optics and twin-tail wind-cloak",
+      "palette": [
+        "#0E4D64",
+        "#2EC4B6",
+        "#D4A359",
+        "#F4EFE6",
+        "#1B263B"
+      ],
+      "primary_asset_id": "IP-CHAR-01"
+    },
+    {
+      "id": "qingwen",
+      "name_en": "Qingwen",
+      "name_zh": "清闻",
+      "archetype": "Far-Hearing Tide Echo Listener",
+      "motif": "Bronze-jade spiral acoustic shell and wave-scroll attire",
+      "palette": [
+        "#1E5F52",
+        "#4DB6AC",
+        "#B07D4F",
+        "#E6D5B8",
+        "#22303C"
+      ],
+      "primary_asset_id": "IP-CHAR-02"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "SC-01",
+      "title_en": "Dawn Over the Craft Harbor",
+      "title_zh": "晨启匠海",
+      "duration_sec": 3.5,
+      "location": "Timber Harbor Jetty at First Light",
+      "characters": [
+        "mingwang",
+        "qingwen"
+      ],
+      "narration_en": "At first light over the coastal workshops, craft awakens before the tide.",
+      "narration_zh": "晨光初落海畔工坊，百工已在潮起之前苏醒。",
+      "visual_direction": "Slow hero push-in on dual guardians standing beside dawn horizon.",
+      "audio_cue": "Warm harbor tide wash + pentatonic chime opening chord (D major pentatonic)."
+    },
+    {
+      "scene_id": "SC-02",
+      "title_en": "Mingwang: Sighting the Horizon",
+      "title_zh": "明望：望海测度",
+      "duration_sec": 3.5,
+      "location": "Harbor Watch Walk",
+      "characters": [
+        "mingwang"
+      ],
+      "narration_en": "Mingwang lifts the horizon lantern, tracing fine proportions across the mist.",
+      "narration_zh": "明望举起望海提灯，在薄雾间校准器物远景与尺度。",
+      "visual_direction": "Pan across Mingwang turnaround and cyan-gold optical lantern motif.",
+      "audio_cue": "Bright high chime melody + subtle lantern beacon shimmer."
+    },
+    {
+      "scene_id": "SC-03",
+      "title_en": "Qingwen: Echo of the Tide Bell",
+      "title_zh": "清闻：聆潮辨音",
+      "duration_sec": 3.5,
+      "location": "Tide Bell Pavilion",
+      "characters": [
+        "qingwen"
+      ],
+      "narration_en": "Qingwen tunes the bronze tide bell, hearing every chisel stroke and loom beat.",
+      "narration_zh": "清闻轻拂青铜潮钟，聆听每一道凿音与织机节拍。",
+      "visual_direction": "Pan across Qingwen listening pose with animated concentric echo rings.",
+      "audio_cue": "Resonant cast-bronze bell overtone + rising jade arpeggio."
+    },
+    {
+      "scene_id": "SC-04",
+      "title_en": "Inside the Coastal Guild Studio",
+      "title_zh": "工坊实景：金工与木作",
+      "duration_sec": 3.5,
+      "location": "Coastal Craft Guild Workshop",
+      "characters": [
+        "mingwang",
+        "qingwen"
+      ],
+      "narration_en": "From goldsmith filigree to mortise-and-tenon timber, digital concepts meet workshop craft.",
+      "narration_zh": "从花丝金工到榫卯木雕，数字创意在此汇入真实工艺。",
+      "visual_direction": "Panoramic horizontal camera glide from goldsmith bench across harbor arch to hardwood bench.",
+      "audio_cue": "Steady rhythmic craft cadence + warm lower wooden marimba pulse."
+    },
+    {
+      "scene_id": "SC-05",
+      "title_en": "From Story to Verified Editions",
+      "title_zh": "可制造性衍生：金饰与硬木",
+      "duration_sec": 3.5,
+      "location": "C2M Craft Specification Table",
+      "characters": [
+        "mingwang",
+        "qingwen"
+      ],
+      "narration_en": "Verified tolerances turn original stories into numbered gold pendants and hardwood editions.",
+      "narration_zh": "经由可制造性校验，原创角色化作编号金饰与硬木典藏。",
+      "visual_direction": "Dual split showcase presenting reversible medallion pendant and hardwood sculpture pair.",
+      "audio_cue": "Bright harmonic swell linking metallic bell shimmer and warm wood tone."
+    },
+    {
+      "scene_id": "SC-06",
+      "title_en": "Harbor of Craft: Original IP & Shared Heritage",
+      "title_zh": "匠海守望：原创守正与公共文脉",
+      "duration_sec": 3.5,
+      "location": "Harbor Horizon Finale Card",
+      "characters": [
+        "mingwang",
+        "qingwen"
+      ],
+      "narration_en": "Harbor of Craft. Original studio characters; traditional maritime folklore remains shared heritage.",
+      "narration_zh": "匠海守望。原创角色设计受权保护，传统海洋民俗原型属公共文化遗产。",
+      "visual_direction": "Gentle pull-back over key visual with clean licensing and public-heritage end slate.",
+      "audio_cue": "Final resolving pentatonic cadence + soft lingering bronze bell decay."
+    }
+  ]
+}

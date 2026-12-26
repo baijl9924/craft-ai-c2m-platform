@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Harbor of Craft Dual Guardians Key Visual Poster (IP-KEY-01)</title>
+  <desc>Original Studio Creation (Clean Room). Key visual poster featuring Mingwang and Qingwen on a coastal harbor craft jetty at dawn. Traditional maritime folklore prototypes and religious site names belong to the public cultural heritage and are not claimed as exclusive intellectual property.</desc>
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081C2B"/>
+      <stop offset="38%" stop-color="#134559"/>
+      <stop offset="72%" stop-color="#2E8680"/>
+      <stop offset="90%" stop-color="#DEAC69"/>
+      <stop offset="100%" stop-color="#F6D59B"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#F2C16B" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#E5984C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E5984C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A5F6E"/>
+      <stop offset="50%" stop-color="#0E3E4F"/>
+      <stop offset="100%" stop-color="#071E2B"/>
+    </linearGradient>
+    <radialGradient id="cyanBeacon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#3FE0D0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#2EC4B6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldTitle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0C4"/>
+      <stop offset="50%" stop-color="#E2B264"/>
+      <stop offset="100%" stop-color="#B07A33"/>
+    </linearGradient>
+    <linearGradient id="jettyWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A3526"/>
+      <stop offset="100%" stop-color="#1E140E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dawn Sky -->
+  <rect width="1600" height="580" fill="url(#dawnSky)"/>
+  <!-- Rising Sun Halo -->
+  <circle cx="800" cy="495" r="290" fill="url(#sunGlow)"/>
+  <circle cx="800" cy="495" r="78" fill="#FFF3CF" opacity="0.92"/>
+
+  <!-- Stylized East Asian Cloud Scrolls -->
+  <g fill="#F5E6C8" opacity="0.16">
+    <path d="M 80 210 Q 140 180 210 200 Q 260 175 330 202 Q 380 218 320 228 L 105 228 Q 58 228 80 210 Z"/>
+    <path d="M 1180 185 Q 1245 155 1315 178 Q 1375 150 1450 180 Q 1500 200 1440 210 L 1210 210 Q 1150 210 1180 185 Z"/>
+    <path d="M 520 350 Q 570 330 635 344 Q 680 326 730 348 L 535 358 Z"/>
+  </g>
+
+  <!-- Distant Coastal Headlands & Guild Rooftops -->
+  <path d="M 0 520 Q 180 430 390 485 Q 540 510 660 535 L 0 535 Z" fill="#0F3545"/>
+  <path d="M 960 535 Q 1120 485 1310 442 Q 1470 415 1600 475 L 1600 535 Z" fill="#0F3545"/>
+  <!-- Curving Craft Workshop Rooftops Left -->
+  <g fill="#0A222E">
+    <path d="M 70 488 Q 140 462 210 488 L 195 522 L 85 522 Z"/>
+    <path d="M 195 496 Q 260 474 325 496 L 312 528 L 208 528 Z"/>
+    <!-- Warm workshop window glows -->
+    <rect x="118" y="498" width="16" height="14" fill="#F2C16B" opacity="0.85"/>
+    <rect x="148" y="498" width="16" height="14" fill="#F2C16B" opacity="0.85"/>
+    <rect x="242" y="504" width="18" height="14" fill="#F2C16B" opacity="0.85"/>
+  </g>
+  <!-- Distant Lighthouse Beacon Right -->
+  <g transform="translate(1360, 392)">
+    <polygon points="-14,68 14,68 8,0 -8,0" fill="#102C39"/>
+    <rect x="-10" y="-12" width="20" height="12" fill="#FFF3CF"/>
+    <polygon points="0,-24 14,-12 -14,-12" fill="#0A222E"/>
+    <polygon points="10,-6 180,-45 180,25" fill="#FFF3CF" opacity="0.14"/>
+    <polygon points="-10,-6 -200,-42 -200,28" fill="#FFF3CF" opacity="0.14"/>
+  </g>
+
+  <!-- Harbor Sea & Shimmering Dawn Reflection -->
+  <rect x="0" y="525" width="1600" height="325" fill="url(#seaGrad)"/>
+  <!-- Sun Reflection Bars -->
+  <g fill="#F4CC80" opacity="0.45">
+    <rect x="710" y="542" width="180" height="6" rx="3"/>
+    <rect x="735" y="562" width="130" height="5" rx="2.5"/>
+    <rect x="752" y="582" width="96" height="4" rx="2"/>
+    <rect x="765" y="602" width="70" height="4" rx="2"/>
+  </g>
+  <!-- Stylized Layered Wave Crests -->
+  <path d="M 0 615 Q 90 582 180 615 T 360 615 T 540 615 T 720 615 T 900 615 T 1080 615 T 1260 615 T 1440 615 T 1600 615 L 1600 850 L 0 850 Z" fill="#0A2E3D" opacity="0.85"/>
+  <path d="M 0 615 Q 90 582 180 615 T 360 615 T 540 615 T 720 615 T 900 615 T 1080 615 T 1260 615 T 1440 615 T 1600 615" fill="none" stroke="#4DB6AC" stroke-width="3" opacity="0.55"/>
+  <path d="M 0 688 Q 110 652 220 688 T 440 688 T 660 688 T 880 688 T 1100 688 T 1320 688 T 1600 688 L 1600 850 L 0 850 Z" fill="#061D29"/>
+  <path d="M 0 688 Q 110 652 220 688 T 440 688 T 660 688 T 880 688 T 1100 688 T 1320 688 T 1600 688" fill="none" stroke="#E6D5B8" stroke-width="2.2" opacity="0.35"/>
+
+  <!-- Foreground Timber Harbor Jetty -->
+  <polygon points="150,740 1450,740 1560,850 40,850" fill="url(#jettyWood)" stroke="#6E513A" stroke-width="2"/>
+  <g stroke="#2C1E15" stroke-width="2.5">
+    <line x1="250" y1="740" x2="180" y2="850"/>
+    <line x1="450" y1="740" x2="410" y2="850"/>
+    <line x1="650" y1="740" x2="640" y2="850"/>
+    <line x1="800" y1="740" x2="800" y2="850"/>
+    <line x1="950" y1="740" x2="960" y2="850"/>
+    <line x1="1150" y1="740" x2="1190" y2="850"/>
+    <line x1="1350" y1="740" x2="1420" y2="850"/>
+  </g>
+
+  <!-- ==================== HERO LEFT: MINGWANG (x=475) ==================== -->
+  <g transform="translate(475, 115) scale(0.95)">
+    <!-- Luminous Horizon Sight Rays -->
+    <polygon points="122,300 420,170 420,390" fill="#2EC4B6" opacity="0.1"/>
+    <!-- Sweeping Wind Cloak -->
+    <path d="M -26 230 C -115 280 -195 370 -215 515 C -145 552 -82 548 -28 505 L 48 485 L 92 558 C 122 528 118 415 54 240 Z" fill="#0B3547" stroke="#081C26" stroke-width="2.5"/>
+    <path d="M -205 504 C -140 538 -84 532 -32 492" fill="none" stroke="#D4A359" stroke-width="4.5"/>
+    <!-- Boots & Legs -->
+    <path d="M -34 452 L -56 665 L -22 665 L -2 475 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <path d="M 24 452 L 54 665 L 88 665 L 46 472 Z" fill="#15202E" stroke="#D4A359" stroke-width="2"/>
+    <!-- Ivory Tunic -->
+    <path d="M -42 232 L 42 232 L 58 485 L -52 485 Z" fill="#F4EFE6" stroke="#102533" stroke-width="2.2"/>
+    <path d="M -26 232 L 16 305 L 28 232" fill="none" stroke="#0E4D64" stroke-width="8"/>
+    <path d="M -26 232 L 16 305 L 28 232" fill="none" stroke="#D4A359" stroke-width="2.5"/>
+    <!-- Mantle & Belt -->
+    <path d="M -56 228 Q 0 208 58 228 L 78 308 Q 22 336 -10 302 Q -46 334 -76 298 Z" fill="#0E4D64" stroke="#D4A359" stroke-width="2.5"/>
+    <rect x="-46" y="362" width="94" height="26" rx="4" fill="#0B3242" stroke="#D4A359" stroke-width="2"/>
+    <circle cx="0" cy="375" r="16" fill="#D4A359" stroke="#102533" stroke-width="2"/>
+    <circle cx="0" cy="375" r="5" fill="#2EC4B6"/>
+    <!-- Raised Lantern Arm -->
+    <path d="M 48 258 L 122 276 L 138 264 L 146 286 L 116 304 L 38 286 Z" fill="#F4EFE6" stroke="#102533" stroke-width="2"/>
+    <circle cx="144" cy="274" r="10" fill="#F3D5BA"/>
+    <!-- Glowing Horizon Lantern -->
+    <g transform="translate(152, 276)">
+      <line x1="0" y1="0" x2="0" y2="26" stroke="#D4A359" stroke-width="3.2"/>
+      <circle cx="0" cy="68" r="88" fill="url(#cyanBeacon)"/>
+      <polygon points="0,24 26,40 26,96 0,112 -26,96 -26,40" fill="#0D3B4C" stroke="#F1CF85" stroke-width="3.5"/>
+      <polygon points="0,34 16,46 16,90 0,102 -16,90 -16,46" fill="#68F2E4"/>
+      <circle cx="0" cy="68" r="11" fill="#FFFFFF"/>
+    </g>
+    <!-- Head & Visor -->
+    <rect x="-11" y="200" width="22" height="32" rx="8" fill="#F3D5BA"/>
+    <path d="M -28 164 Q -76 174 -124 214 Q -80 202 -36 190 Z" fill="#2EC4B6" stroke="#0E4D64" stroke-width="1.5"/>
+    <ellipse cx="0" cy="122" rx="18" ry="13" fill="#182738"/>
+    <line x1="-38" y1="118" x2="40" y2="124" stroke="#F1CF85" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -30 160 C -30 196 -16 212 0 214 C 16 212 30 196 30 160 C 30 134 18 126 0 126 C -18 126 -30 134 -30 160 Z" fill="#F3D5BA" stroke="#102533" stroke-width="2"/>
+    <ellipse cx="-12" cy="172" rx="5" ry="6" fill="#0E4D64"/>
+    <ellipse cx="14" cy="172" rx="5" ry="6" fill="#0E4D64"/>
+    <circle cx="14" cy="172" r="14" fill="#2EC4B6" fill-opacity="0.34" stroke="#F1CF85" stroke-width="2.6"/>
+    <path d="M -32 162 Q -28 128 0 124 Q 30 128 32 162 Q 20 142 10 154 Q 0 138 -12 154 Z" fill="#182738"/>
+    <path d="M -26 144 Q 0 136 26 144" fill="none" stroke="#D4A359" stroke-width="3"/>
+  </g>
+
+  <!-- ==================== HERO RIGHT: QINGWEN (x=1125) ==================== -->
+  <g transform="translate(1125, 125) scale(0.95)">
+    <!-- Acoustic Wave Echo Halo -->
+    <g fill="none" opacity="0.65">
+      <circle cx="-26" cy="182" r="78" stroke="#4DB6AC" stroke-width="2"/>
+      <circle cx="-26" cy="182" r="118" stroke="#DFB17E" stroke-width="1.8" stroke-dasharray="8,6"/>
+      <circle cx="-26" cy="182" r="160" stroke="#4DB6AC" stroke-width="1.4" stroke-dasharray="5,8"/>
+    </g>
+    <!-- Flowing Wave Ribbons -->
+    <path d="M 48 270 C 138 325 178 440 160 562 C 118 532 95 470 72 390 Z" fill="#E6D5B8" stroke="#B07D4F" stroke-width="2"/>
+    <!-- Boots -->
+    <path d="M -32 612 L -38 660 L -8 660 L -4 612 Z" fill="#22303C"/>
+    <path d="M 8 612 L 12 660 L 42 660 L 36 612 Z" fill="#22303C"/>
+    <!-- Layered Jade Wave Skirt -->
+    <path d="M -46 380 L 46 380 L 94 628 Q 0 652 -94 628 Z" fill="#1E5F52" stroke="#102A24" stroke-width="2.2"/>
+    <path d="M -24 382 L 24 382 L 42 630 Q 0 644 -42 630 Z" fill="#E6D5B8" stroke="#B07D4F" stroke-width="1.8"/>
+    <path d="M -88 604 Q -44 584 0 604 T 88 604" fill="none" stroke="#4DB6AC" stroke-width="3.5"/>
+    <!-- Upper Robe -->
+    <path d="M -42 242 L 42 242 L 46 384 L -46 384 Z" fill="#1E5F52" stroke="#102A24" stroke-width="2.2"/>
+    <path d="M -24 242 L 14 314 L 24 242" fill="none" stroke="#E6D5B8" stroke-width="7.5"/>
+    <!-- Sleeves & Tide Bell -->
+    <path d="M -42 256 L -108 358 L -76 416 L -34 374 Z" fill="#E6D5B8" stroke="#1E5F52" stroke-width="2"/>
+    <circle cx="-86" cy="396" r="10" fill="#F3D5BA"/>
+    <g transform="translate(-96, 398)">
+      <path d="M -16 66 Q -14 26 0 22 Q 14 26 16 66 Z" fill="#DFB17E" stroke="#5C3B1E" stroke-width="2"/>
+      <circle cx="0" cy="72" r="5" fill="#4DB6AC"/>
+    </g>
+    <!-- Right Arm Raised Listening -->
+    <path d="M 40 256 L 82 288 L 48 202 L 30 212 L 50 274 L 26 284 Z" fill="#E6D5B8" stroke="#1E5F52" stroke-width="2"/>
+    <circle cx="38" cy="202" r="9.5" fill="#F3D5BA"/>
+    <!-- Belt -->
+    <rect x="-46" y="370" width="92" height="24" rx="4" fill="#133D35" stroke="#DFB17E" stroke-width="2"/>
+    <!-- Head & Spiral Acoustic Shell -->
+    <path d="M -40 168 C -44 210 -38 242 -24 252 L -12 246 L -12 212 L 12 212 L 12 246 L 24 252 C 38 242 44 210 40 168 C 38 134 20 128 0 128 C -20 128 -38 134 -40 168 Z" fill="#22303C"/>
+    <rect x="-10" y="210" width="20" height="34" rx="8" fill="#F3D5BA"/>
+    <path d="M -29 168 C -29 202 -15 218 0 220 C 15 218 29 202 29 168 C 29 144 16 134 0 134 C -16 134 -29 144 -29 168 Z" fill="#F3D5BA" stroke="#22303C" stroke-width="2"/>
+    <ellipse cx="-12" cy="182" rx="4.8" ry="5.5" fill="#1E5F52"/>
+    <ellipse cx="12" cy="182" rx="4.8" ry="5.5" fill="#1E5F52"/>
+    <!-- Bronze-Jade Acoustic Ear-Cuff -->
+    <g transform="translate(-32, 182)">
+      <circle cx="0" cy="0" r="14" fill="#DFB17E" stroke="#12322B" stroke-width="2"/>
+      <path d="M 0 0 m -2 0 a 2 2 0 1 0 4 0 a 5 5 0 1 0 -10 0 a 8 8 0 1 0 16 0" fill="none" stroke="#4DB6AC" stroke-width="2.2"/>
+    </g>
+    <path d="M -32 168 Q -28 136 0 132 Q 28 136 32 168 Q 20 148 8 160 Q 0 144 -10 160 Z" fill="#22303C"/>
+    <path d="M -18 138 Q 0 128 18 138" fill="none" stroke="#4DB6AC" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- ==================== CENTER TYPOGRAPHIC TITLE LOCKUP ==================== -->
+  <g transform="translate(800, 128)" text-anchor="middle">
+    <line x1="-220" y1="-52" x2="220" y2="-52" stroke="#D4A359" stroke-width="1.5" opacity="0.7"/>
+    <text x="0" y="-66" font-family="DejaVu Sans, sans-serif" font-size="14" letter-spacing="5" fill="#9BD8D3">ORIGINAL MARITIME CRAFT IP SERIES</text>
+    <text x="0" y="6" font-family="DejaVu Serif, serif" font-size="60" font-weight="bold" letter-spacing="6" fill="url(#goldTitle)">HARBOR OF CRAFT</text>
+    <text x="0" y="64" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="8" fill="#F4EFE6">匠海守望 / 晨织与潮钟</text>
+    <rect x="-250" y="88" width="500" height="34" rx="17" fill="#081C2B" fill-opacity="0.72" stroke="#D4A359" stroke-width="1.4"/>
+    <text x="0" y="110" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="15" fill="#F1CF85">MINGWANG (明望) &amp; QINGWEN (清闻) | PILOT EPISODE KEY VISUAL</text>
+  </g>
+
+  <!-- Ornamental Frame Corners -->
+  <path d="M 24 64 L 24 24 L 64 24 M 1536 24 L 1576 24 L 1576 64 M 24 800 L 24 836 L 64 836 M 1536 836 L 1576 836 L 1576 800" fill="none" stroke="#D4A359" stroke-width="2.5" opacity="0.75"/>
+
+  <!-- Compliance Footer Bar -->
+  <rect x="0" y="848" width="1600" height="52" fill="#061620"/>
+  <text x="28" y="879" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#9BD8D3">Asset ID: IP-KEY-01 | Original Studio Creation (Clean Room)</text>
+  <text x="1572" y="879" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#F1CF85">Public Heritage Notice: Traditional maritime folklore prototypes and religious site names remain public heritage and are not claimed as exclusive IP.</text>
+</svg>

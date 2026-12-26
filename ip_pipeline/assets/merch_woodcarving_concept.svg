@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Paired Hardwood Guardian Figurines Concept (IP-MERCH-02)</title>
+  <desc>Original Studio Creation (Clean Room). Commercial merchandise design and hardwood carving manufacturability specification for paired Mingwang and Qingwen tabletop sculptures on an interlocking mortise-and-tenon wave plinth. Traditional folklore prototypes remain public heritage and are not claimed as exclusive IP.</desc>
+  <defs>
+    <linearGradient id="rosewood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5133"/>
+      <stop offset="45%" stop-color="#683921"/>
+      <stop offset="100%" stop-color="#412011"/>
+    </linearGradient>
+    <linearGradient id="walnutLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A86E48"/>
+      <stop offset="100%" stop-color="#6D4126"/>
+    </linearGradient>
+    <linearGradient id="brassInlay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6D88C"/>
+      <stop offset="50%" stop-color="#CE9B4B"/>
+      <stop offset="100%" stop-color="#8D6324"/>
+    </linearGradient>
+    <pattern id="woodDraftGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2D6C5" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Studio Drafting Background -->
+  <rect width="1600" height="900" fill="#F4EDE2"/>
+  <rect x="0" y="90" width="1600" height="758" fill="url(#woodDraftGrid)"/>
+
+  <!-- Header -->
+  <rect width="1600" height="90" fill="#3B2316"/>
+  <rect x="0" y="86" width="1600" height="4" fill="url(#brassInlay)"/>
+  <text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="bold" fill="#F7EFE4">DERIVATIVE MERCHANDISE CONCEPT // HARDWOOD GUARDIAN SCULPTURE PAIR</text>
+  <text x="36" y="68" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#DFC3A0">SKU SERIES: HC-WD-02 | KILN-DRIED ROSEWOOD &amp; WALNUT | BRASS INLAY | INTERLOCKING MORTISE-AND-TENON WAVE PLINTH</text>
+  <rect x="1376" y="22" width="192" height="44" rx="6" fill="#27160D" stroke="#CE9B4B" stroke-width="1.5"/>
+  <text x="1472" y="50" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="bold" fill="#F6D88C">ID: IP-MERCH-02</text>
+
+  <!-- ==================== HERO ELEVATION DRAWING (LEFT/CENTER) ==================== -->
+  <rect x="42" y="122" width="1032" height="696" rx="10" fill="#FAF6EF" stroke="#CBBAA3" stroke-width="2"/>
+  <text x="72" y="158" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#4B2B1A">FRONT ELEVATION (1:1 PROPORTIONAL CARVING STUDY WITH BRASS INLAYS)</text>
+
+  <!-- Vertical Wood Grain Indicators -->
+  <g stroke="#B89B7A" stroke-width="1.5" fill="none">
+    <line x1="120" y1="220" x2="120" y2="540"/>
+    <polygon points="120,210 114,224 126,224" fill="#B89B7A"/>
+    <polygon points="120,550 114,536 126,536" fill="#B89B7A"/>
+  </g>
+  <text x="108" y="385" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#7D5C40" transform="rotate(-90 108 385)">VERTICAL GRAIN DIRECTION (ANTI-SHEAR)</text>
+
+  <!-- Left Carved Figurine: Mingwang (Stylized Faceted Hardwood) -->
+  <g transform="translate(360, 210)">
+    <!-- Solid Back Cloak Block (Integrated into base for structural strength) -->
+    <path d="M -52 126 L -102 440 L 106 440 L 66 126 Z" fill="url(#rosewood)" stroke="#2E160B" stroke-width="2.5"/>
+    <!-- Faceted Inner Tunic Plane -->
+    <polygon points="-42,126 42,126 56,440 -56,440" fill="url(#walnutLight)" stroke="#3D1F10" stroke-width="2"/>
+    <!-- Carved Cross-Collar Ridge -->
+    <path d="M -28 128 L 16 200 L 28 128" fill="none" stroke="#412011" stroke-width="7"/>
+    <!-- Sculpted Mantle Facet -->
+    <polygon points="-64,124 0,104 64,124 82,210 0,236 -82,210" fill="url(#rosewood)" stroke="#2E160B" stroke-width="2"/>
+    <!-- Brass Compass Waist Inlay -->
+    <rect x="-48" y="258" width="96" height="22" fill="#4A2614"/>
+    <circle cx="0" cy="269" r="16" fill="url(#brassInlay)" stroke="#3B2010" stroke-width="2"/>
+    <!-- Integrated Brass Lantern Inlay on Right Arm Block -->
+    <path d="M 48 164 L 94 236 L 68 258 L 36 196 Z" fill="url(#walnutLight)" stroke="#2E160B" stroke-width="2"/>
+    <polygon points="84,250 106,264 106,306 84,320 62,306 62,264" fill="url(#brassInlay)" stroke="#3B2010" stroke-width="2.5"/>
+    <polygon points="84,264 96,272 96,298 84,306 72,298 72,272" fill="#2EC4B6" opacity="0.8"/>
+    <!-- Carved Stylized Head & Topknot -->
+    <ellipse cx="0" cy="18" rx="18" ry="13" fill="url(#rosewood)" stroke="#2E160B" stroke-width="2"/>
+    <line x1="-34" y1="16" x2="36" y2="18" stroke="url(#brassInlay)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -34 62 C -34 98 -18 114 0 116 C 18 114 34 98 34 62 C 34 32 20 22 0 22 C -20 22 -34 32 -34 62 Z" fill="url(#walnutLight)" stroke="#2E160B" stroke-width="2.2"/>
+    <!-- Brass Optical Monocle Pin Inlay -->
+    <circle cx="14" cy="70" r="13" fill="none" stroke="url(#brassInlay)" stroke-width="3.5"/>
+    <path d="M -34 58 Q -28 24 0 22 Q 28 24 34 58 Q 18 40 0 50 Q -18 40 -34 58 Z" fill="#4A2614"/>
+    <!-- Height Dimension Callout -->
+    <line x1="-138" y1="6" x2="-138" y2="440" stroke="#7D4A28" stroke-width="1.6"/>
+    <line x1="-148" y1="6" x2="-128" y2="6" stroke="#7D4A28" stroke-width="1.6"/>
+    <line x1="-148" y1="440" x2="-128" y2="440" stroke="#7D4A28" stroke-width="1.6"/>
+    <text x="-152" y="226" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold" fill="#5E3420">180 mm</text>
+  </g>
+
+  <!-- Right Carved Figurine: Qingwen (Stylized Faceted Hardwood) -->
+  <g transform="translate(755, 226)">
+    <!-- Solid Draped Wave-Skirt & Ribbon Relief (Attached to Plinth) -->
+    <path d="M -50 120 L 50 120 L 106 424 L -106 424 Z" fill="url(#rosewood)" stroke="#2E160B" stroke-width="2.5"/>
+    <polygon points="-32,124 32,124 54,424 -54,424" fill="url(#walnutLight)" stroke="#3D1F10" stroke-width="2"/>
+    <!-- Carved Wave Scroll Grooves -->
+    <path d="M -94 388 Q -48 364 0 388 T 94 388" fill="none" stroke="#2E160B" stroke-width="4"/>
+    <path d="M -88 366 Q -44 344 0 366 T 88 366" fill="none" stroke="url(#brassInlay)" stroke-width="2.5"/>
+    <!-- Integrated Sleeve Facets -->
+    <polygon points="-50,136 -94,256 -56,282 -26,214" fill="url(#walnutLight)" stroke="#2E160B" stroke-width="2"/>
+    <polygon points="50,136 94,256 56,282 26,214" fill="url(#walnutLight)" stroke="#2E160B" stroke-width="2"/>
+    <!-- Brass Tide Bell Inlay -->
+    <g transform="translate(-58, 268)">
+      <path d="M -16 44 Q -14 10 0 6 Q 14 10 16 44 Z" fill="url(#brassInlay)" stroke="#3B2010" stroke-width="2"/>
+      <circle cx="0" cy="48" r="5" fill="#4DB6AC"/>
+    </g>
+    <!-- Waist Band -->
+    <rect x="-48" y="246" width="96" height="20" fill="#4A2614"/>
+    <circle cx="0" cy="256" r="12" fill="url(#brassInlay)"/>
+    <!-- Carved Head & Spiral Shell Brass Inlay -->
+    <path d="M -42 66 C -46 112 -36 144 -20 152 L 20 152 C 36 144 46 112 42 66 C 40 30 20 22 0 22 C -20 22 -40 30 -42 66 Z" fill="#4A2614" stroke="#2E160B" stroke-width="2"/>
+    <path d="M -30 66 C -30 98 -16 114 0 116 C 16 114 30 98 30 66 C 30 40 16 30 0 30 C -16 30 -30 40 -30 66 Z" fill="url(#walnutLight)" stroke="#2E160B" stroke-width="2"/>
+    <!-- Brass Acoustic Shell Ear-Cuff -->
+    <circle cx="-34" cy="74" r="14" fill="url(#brassInlay)" stroke="#2E160B" stroke-width="2"/>
+    <path d="M -34 74 m -2 0 a 2 2 0 1 0 4 0 a 5 5 0 1 0 -10 0 a 8 8 0 1 0 16 0" fill="none" stroke="#1E5F52" stroke-width="2.2"/>
+    <!-- Height Dimension Callout -->
+    <line x1="138" y1="22" x2="138" y2="424" stroke="#7D4A28" stroke-width="1.6"/>
+    <line x1="128" y1="22" x2="148" y2="22" stroke="#7D4A28" stroke-width="1.6"/>
+    <line x1="128" y1="424" x2="148" y2="424" stroke="#7D4A28" stroke-width="1.6"/>
+    <text x="150" y="226" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold" fill="#5E3420">172 mm</text>
+  </g>
+
+  <!-- ==================== INTERLOCKING MORTISE-AND-TENON WAVE PLINTH ==================== -->
+  <g transform="translate(178, 650)">
+    <!-- Left Plinth Half -->
+    <path d="M 0 14 Q 80 -8 165 14 T 355 12 L 385 12 L 368 44 L 395 76 L 0 76 Z" fill="#542D19" stroke="#261208" stroke-width="2.5"/>
+    <!-- Right Plinth Half (Interlocking Dovetail Tenon Seam) -->
+    <path d="M 385 12 L 368 44 L 395 76 L 760 76 L 760 14 Q 680 -8 595 14 T 385 12 Z" fill="#683A22" stroke="#261208" stroke-width="2.5"/>
+    <!-- Brass Dovetail Key Accent -->
+    <polygon points="364,34 398,34 390,44 398,54 364,54 372,44" fill="url(#brassInlay)" stroke="#261208" stroke-width="1.8"/>
+    <!-- Wave Contour Lines on Plinth -->
+    <path d="M 18 46 Q 96 28 174 46 T 340 46 M 420 46 Q 500 28 580 46 T 742 46" fill="none" stroke="#9B6644" stroke-width="2.2"/>
+    <!-- Plinth Total Width Callout -->
+    <line x1="0" y1="108" x2="760" y2="108" stroke="#5E3420" stroke-width="1.8"/>
+    <line x1="0" y1="94" x2="0" y2="122" stroke="#5E3420" stroke-width="1.6"/>
+    <line x1="760" y1="94" x2="760" y2="122" stroke="#5E3420" stroke-width="1.6"/>
+    <rect x="242" y="94" width="276" height="28" rx="4" fill="#FAF6EF" stroke="#5E3420"/>
+    <text x="380" y="113" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="bold" fill="#4B2B1A">PLINTH: 240 x 85 x 28 mm (2-PC)</text>
+  </g>
+
+  <!-- ==================== RIGHT SPEC SIDEBAR ==================== -->
+  <rect x="1104" y="122" width="456" height="696" rx="10" fill="#EFE6D7" stroke="#C4B094" stroke-width="2"/>
+  <text x="1130" y="160" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#4B2B1A">CARVING &amp; JOINERY CONSTRAINTS</text>
+
+  <!-- Mortise Joint Close-up Diagram -->
+  <rect x="1130" y="176" width="404" height="176" rx="8" fill="#FAF6EF" stroke="#C4B094"/>
+  <text x="1148" y="202" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#5E3420">PLINTH DOVETAIL INTERLOCK (TOP VIEW)</text>
+  <g transform="translate(1176, 224)">
+    <path d="M 0 0 L 146 0 L 146 28 L 178 16 L 178 84 L 146 72 L 146 100 L 0 100 Z" fill="#683921" stroke="#261208" stroke-width="2"/>
+    <path d="M 190 0 L 310 0 L 310 100 L 190 100 L 190 72 L 222 84 L 222 16 L 190 28 Z" fill="#8B5133" stroke="#261208" stroke-width="2"/>
+    <text x="68" y="56" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#F7EFE4">TENON</text>
+    <text x="266" y="56" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#F7EFE4">MORTISE</text>
+    <text x="184" y="118" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#5E3420">SLIP-FIT TOLERANCE: +/- 0.12 mm</text>
+  </g>
+
+  <!-- Timber & Finish Specs -->
+  <text x="1130" y="388" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#4B2B1A">APPROVED TIMBER &amp; FINISH MATRIX</text>
+  <g transform="translate(1130, 404)" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#3B2518">
+    <rect x="0" y="0" width="38" height="30" rx="4" fill="#5E3420" stroke="#261208"/>
+    <text x="50" y="13" font-weight="bold">Collector Grade: Burmese Padauk / Rosewood</text>
+    <text x="50" y="28" font-size="11.5" fill="#6E4E39">CITES-documented legal stock | Kiln MC 8% to 11%</text>
+
+    <rect x="0" y="44" width="38" height="30" rx="4" fill="#8A5A3B" stroke="#261208"/>
+    <text x="50" y="57" font-weight="bold">Standard Grade: FSC North American Black Walnut</text>
+    <text x="50" y="72" font-size="11.5" fill="#6E4E39">5-axis CNC roughing + artisan hand-chisel detailing</text>
+
+    <rect x="0" y="88" width="38" height="30" rx="4" fill="url(#brassInlay)" stroke="#5E3D12"/>
+    <text x="50" y="101" font-weight="bold">Inlays: H62 Satin Brass + Cold Jade Lacquer</text>
+    <text x="50" y="116" font-size="11.5" fill="#6E4E39">Pin-pegged >= 3.0 mm depth, flush sanded</text>
+  </g>
+
+  <!-- QC Tolerances Box -->
+  <text x="1130" y="564" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#4B2B1A">HARDWOOD CARVING QC GATES</text>
+  <rect x="1130" y="578" width="404" height="214" rx="8" fill="#FAF6EF" stroke="#C4B094"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#3B2518">
+    <text x="1146" y="604">1. Min carving rib/cloak thickness: >= 4.0 mm.</text>
+    <text x="1146" y="628">2. Max unsupported overhang: &lt;= 18.0 mm (lantern/ribbons).</text>
+    <text x="1146" y="652">3. Equilibrium moisture content at shipment: 8% to 11%.</text>
+    <text x="1146" y="676">4. Finish: 3 coats hand-rubbed beeswax + tung oil (0 VOC).</text>
+    <text x="1146" y="700">5. 48-hour 35% to 75% RH climate chamber crack check.</text>
+    <text x="1146" y="724">6. Plinth underside: brass edition plate + laser QR/serial.</text>
+    <text x="1146" y="748">7. Drop-tested EVA foam cradle inside rigid gift box.</text>
+    <text x="1146" y="772" fill="#7D4A28">8. Certificate includes public heritage non-exclusivity note.</text>
+  </g>
+
+  <!-- Compliance Footer -->
+  <rect x="0" y="848" width="1600" height="52" fill="#2A180E"/>
+  <text x="28" y="879" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#DFC3A0">Original Studio Creation (Clean Room) | Commercial Hardwood Collectible Spec</text>
+  <text x="1572" y="879" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#F6D88C">Public Heritage Notice: Traditional maritime folklore prototypes and religious site names remain public heritage and are not claimed as exclusive IP.</text>
+</svg>

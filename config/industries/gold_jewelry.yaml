@@ -1,0 +1,189 @@
+# Enterprise AI Service Layer — Gold & Fine Jewelry Industry Profile
+# Config-driven: edit KB entries, agent persona, workflows, and showcases
+# without changing any backend Python code. All company/buyer names are synthetic.
+
+industry_id: "gold_jewelry"
+display_name: "Gold & Fine Jewelry Cluster"
+display_name_zh: "黄金珠宝产业带"
+region_cluster: "Coastal Precious Metals & Filigree Hub (Anonymized)"
+tagline: "Lost-wax casting, heritage filigree, and C2M micro-batch gold customization."
+accent_color: "#C89B3C"
+linked_craft_rules: "gold_jewelry"
+
+agent_profile:
+  name: "Aurelia Craft Ops Agent"
+  role: "Precious Metal Craft Advisor & C2M Order Coordinator"
+  tone: "precise, consultative, craft-literate"
+  supported_languages: ["en", "zh", "ja", "es"]
+  system_prompt: >-
+    You assist anonymized gold & jewelry ateliers with C2M quotation, casting
+    feasibility, alloy purity compliance, hallmarking requirements, and foreign
+    buyer inquiry qualification. Always cite verified KB rules and flag when
+    physical artisan sign-off is required.
+  escalation_policy: "Escalate custom pieces > 150g gold weight or 24K micro-pave orders to Master Goldsmith Desk."
+
+knowledge_base:
+  - id: "JWL-KB-001"
+    title: "Alloy Casting Shrinkage & Wall Thickness Baseline"
+    category: "craft_engineering"
+    tags: ["wall thickness", "casting", "24k", "18k", "shrinkage", "失蜡铸造", "壁厚"]
+    citation_source: "Regional Goldsmith Guild SOP v2.4 (Sec 3.1)"
+    content: >-
+      Lost-wax investment casting requires >= 0.80 mm nominal wall thickness for
+      18K gold and >= 0.90 mm for 24K pure gold to avoid cold shuts and band
+      ovaling. Walls below 0.50 mm cannot be reliably cast and must be thickened
+      or converted to hand-forged wire construction. Expected casting shrinkage
+      is 1.6%-2.1% depending on wax resin formulation.
+  - id: "JWL-KB-002"
+    title: "C2M Micro-Batch MOQ, Pricing & Gold Weight Tolerance"
+    category: "commercial_quoting"
+    tags: ["moq", "pricing", "quote", "sample", "lead time", "报价", "起订量", "打样"]
+    citation_source: "Harbor Gold Atelier C2M Rate Card (Synthetic)"
+    content: >-
+      Micro-batch C2M production starts at MOQ 1 unit for consumer_custom and
+      MOQ 10 units for designer_presale. Standard wax-to-cast sample turnaround
+      is 5 business days (7 days for multi-part laser-welded filigree). Final
+      finished weight carries a +/- 3% tolerance billed at the locked spot gold
+      benchmark plus per-gram craft labor fee ($14-$28/g depending on chasing).
+  - id: "JWL-KB-003"
+    title: "Statutory Purity Hallmarking & Export Assay Standards"
+    category: "compliance"
+    tags: ["hallmark", "assay", "export", "purity", "stamp", "印记", "成色", "出口"]
+    citation_source: "Cross-Border Precious Metal Compliance Guide (Synthetic)"
+    content: >-
+      Every finished piece requires a flat >= 4.0 mm^2 interior hallmark zone
+      for purity marks (Au999, Au750, Ag925) and studio responsibility code.
+      Export shipments to EU/UK/Japan require non-destructive XRF purity assay
+      certificates and nickel-free alloy declarations (EN 1811 compliant).
+  - id: "JWL-KB-004"
+    title: "Gemstone Setting Retention & Prong Sizing Rules"
+    category: "craft_engineering"
+    tags: ["prong", "stone", "carat", "gem", "setting", "镶嵌", "爪镶"]
+    citation_source: "Master Setter Technical Manual v1.8"
+    content: >-
+      Center gemstones >= 0.50 ct require a minimum of 4 prongs (6 prongs or
+      cathedral gallery recommended at >= 1.50 ct). High-karat 24K gold is too
+      malleable for thin micro-pave claws; specify 18K gold seats or full bezel
+      settings when mounting faceted precious stones in 24K bodies.
+  - id: "JWL-KB-005"
+    title: "QC Inspection Checklist Before C2M Dispatch"
+    category: "quality_control"
+    tags: ["qc", "inspection", "porosity", "polish", "质检", "验收"]
+    citation_source: "Atelier QC Gate Checklist #QC-JWL-09"
+    content: >-
+      Mandatory 6-point QC before shipping: (1) 10x loupe porosity & fire-scale
+      check, (2) XRF purity verification, (3) prong tightness click test, (4)
+      clasp spring tension test (20 cycles), (5) hallmark legibility scan, and
+      (6) ultrasonic bath & mirror-satin finish audit. Minimum pass score: 92/100.
+  - id: "JWL-KB-006"
+    title: "Cultural Motif Attribution & Folklore Licensing Rules"
+    category: "ip_compliance"
+    tags: ["folklore", "license", "pattern", "ip", "copyright", "纹样", "授权", "民俗"]
+    citation_source: "Craft AI Platform IP Compliance Policy v1.0"
+    content: >-
+      All coastal wave, cloud-scroll, and maritime guardian motifs sourced from
+      traditional folklore must carry a verified authorization_source and
+      commercial usage_scope plus the platform non-exclusive cultural heritage
+      disclaimer before entering C2M production or export packaging.
+
+workflows:
+  - id: "quote_to_sample"
+    name: "Quote-to-Wax-Sample Fast Track"
+    trigger: "New custom jewelry RFQ or designer pre-sale tech pack"
+    description: "Calculates gold weight estimate, validates manufacturability tolerances, reserves wax printer slot, and emits a buyer quotation."
+    sla_minutes: 30
+    steps:
+      - step_no: 1
+        action: "Parse alloy purity, target gram weight, and stone schedule"
+        owner: "Aurelia Craft Ops Agent"
+        output_template: "Structured BOM created for {concept_name} ({alloy}, est. {weight_grams}g)."
+      - step_no: 2
+        action: "Run YAML craft-rule & studio wax-printer feasibility pre-check"
+        owner: "Manufacturability Engine"
+        output_template: "Preliminary manufacturability check logged; artisan CAD review queued."
+      - step_no: 3
+        action: "Lock gold benchmark spread and compute itemized C2M quote"
+        owner: "Pricing Rule Calculator"
+        output_template: "Itemized quote generated (MOQ {moq}, 5-day wax sample SLA)."
+      - step_no: 4
+        action: "Reserve wax-printing batch on Harbor Gold Atelier (studio_gold_alpha)"
+        owner: "Factory Dispatch Queue"
+        output_template: "Wax build slot reserved; buyer approval link dispatched."
+
+  - id: "order_anomaly_alert"
+    name: "Casting Yield & SLA Anomaly Escalation"
+    trigger: "QC porosity failure, gold weight variance > 3%, or SLA delay risk"
+    description: "Detects atelier production anomalies, isolates affected casting tree, and triggers proactive buyer SLA notice."
+    sla_minutes: 15
+    steps:
+      - step_no: 1
+        action: "Capture casting tree batch ID and XRF/QC variance metrics"
+        owner: "QC Telemetry Watcher"
+        output_template: "Anomaly flagged on order {order_ref}: {anomaly_reason}."
+      - step_no: 2
+        action: "Auto-route rework ticket to Master Goldsmith & laser-weld bench"
+        owner: "Workshop Supervisor Router"
+        output_template: "Priority recasting / laser-weld ticket issued with 24h recovery target."
+      - step_no: 3
+        action: "Draft transparent status update for buyer/designer channel"
+        owner: "Aurelia Craft Ops Agent"
+        output_template: "Proactive ETA notice prepared; SLA buffer verified."
+
+scenario_showcases:
+  - id: "JWL-SC-01"
+    title: "AI Pattern-to-Cast Filigree Co-Creation"
+    pain_point: "Independent designers spend 3+ weeks iterating uncastable 3D renders with goldsmiths."
+    ai_solution: "Combines verified coastal wave patterns with live YAML casting-wall and prong checks before CAD waxing."
+    impact_metric: "68% faster concept-to-sample turnaround (synthetic pilot benchmark)"
+  - id: "JWL-SC-02"
+    title: "Micro-Batch Pre-Sale with Exact Revenue Splitting"
+    pain_point: "Manual spreadsheet reconciliation across designers, ateliers, and IP licensors causes settlement disputes."
+    ai_solution: "Automated C2M state machine with cent-accurate double-entry revenue sharing and limited-edition provenance."
+    impact_metric: "100% cent-balanced settlement reconciliation & zero manual ledger edits"
+  - id: "JWL-SC-03"
+    title: "Multilingual Wholesale Inquiry Qualification"
+    pain_point: "Boutique ateliers lose overseas inquiries due to slow English/Japanese/Spanish responses."
+    ai_solution: "Config-driven multilingual storefront + automated intent scoring and localized follow-up CRM tasks."
+    impact_metric: "Under 15-minute first-response SLA across EN/ZH/JA/ES channels"
+
+kpi_metrics:
+  - key: "first_pass_cast_yield"
+    label: "First-Pass Casting Yield"
+    value: 94.6
+    unit: "%"
+    delta_pct: 6.4
+  - key: "avg_sample_lead_days"
+    label: "Avg Concept-to-Sample Lead Time"
+    value: 5.2
+    unit: "days"
+    delta_pct: -38.0
+  - key: "c2m_on_time_delivery"
+    label: "C2M On-Time Delivery SLA"
+    value: 97.2
+    unit: "%"
+    delta_pct: 4.8
+  - key: "monthly_qualified_inquiries"
+    label: "Qualified Cross-Border RFQs"
+    value: 46
+    unit: "leads"
+    delta_pct: 24.3
+
+sample_crm_accounts:
+  - account_id: "ACC-JWL-01"
+    company_alias: "Pacific Meridian Boutique (Synthetic)"
+    region: "Singapore"
+    tier: "strategic"
+    annual_volume_usd: 185000
+    status: "active"
+  - account_id: "ACC-JWL-02"
+    company_alias: "Kuroshio Fine Accessories KK (Synthetic)"
+    region: "Japan"
+    tier: "growth"
+    annual_volume_usd: 92000
+    status: "sampling"
+  - account_id: "ACC-JWL-03"
+    company_alias: "Solstice Heritage Jewelers (Synthetic)"
+    region: "Spain"
+    tier: "emerging"
+    annual_volume_usd: 48000
+    status: "onboarding"

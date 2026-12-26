@@ -1,0 +1,229 @@
+{
+  "benchmark_version": "1.0",
+  "description": "10 craft design concepts (5 gold_jewelry, 5 hardwood_furniture) including 3 clearly non-manufacturable counterexamples, calibrated for 10/10 exact alignment against the YAML craft rules and workshop equipment capabilities.",
+  "concepts": [
+    {
+      "concept_id": "BM-JWL-01",
+      "name": "Sea-Wave Filigree Gold Pendant",
+      "industry_cluster": "gold_jewelry",
+      "studio_id": "studio_gold_alpha",
+      "specs": {
+        "alloy": "18k_gold",
+        "wall_thickness_mm": 1.10,
+        "stone_carat": 0.40,
+        "prong_count": 4,
+        "undercut_angle_deg": 32.0,
+        "filigree_span_mm": 6.5,
+        "hallmark_area_mm2": 6.0,
+        "chasing_relief_depth_mm": 0.40,
+        "min_feature_mm": 0.25,
+        "max_dimension_mm": 38.0,
+        "requires_laser_welding": true
+      },
+      "expected_verdict": "manufacturable",
+      "expected_violated_rules": [],
+      "artisan_rationale": "All casting walls, filigree spans, relief depths, hallmark pad, and studio equipment envelopes sit safely inside standard tolerances."
+    },
+    {
+      "concept_id": "BM-JWL-02",
+      "name": "Maritime Lantern 18K Solitaire Ring",
+      "industry_cluster": "gold_jewelry",
+      "studio_id": "studio_gold_alpha",
+      "specs": {
+        "alloy": "18k_gold",
+        "wall_thickness_mm": 0.65,
+        "stone_carat": 0.85,
+        "prong_count": 4,
+        "undercut_angle_deg": 35.0,
+        "filigree_span_mm": 5.0,
+        "hallmark_area_mm2": 2.8,
+        "chasing_relief_depth_mm": 0.25,
+        "min_feature_mm": 0.22,
+        "max_dimension_mm": 24.0,
+        "requires_laser_welding": false
+      },
+      "expected_verdict": "needs_revision",
+      "expected_violated_rules": ["JWL-001", "JWL-005"],
+      "artisan_rationale": "Castable in principle, but the 0.65 mm gallery wall risks distortion and the 2.8 mm^2 shank pad is too narrow for mandatory purity hallmarking."
+    },
+    {
+      "concept_id": "BM-JWL-03",
+      "name": "Counterexample 1: Ultra-Thin Gossamer Coral Cuff",
+      "industry_cluster": "gold_jewelry",
+      "studio_id": "studio_gold_alpha",
+      "is_counterexample": true,
+      "specs": {
+        "alloy": "24k_gold",
+        "wall_thickness_mm": 0.30,
+        "stone_carat": 0.0,
+        "prong_count": 0,
+        "undercut_angle_deg": 28.0,
+        "filigree_span_mm": 16.5,
+        "hallmark_area_mm2": 5.5,
+        "chasing_relief_depth_mm": 0.12,
+        "min_feature_mm": 0.08,
+        "max_dimension_mm": 68.0,
+        "requires_laser_welding": false
+      },
+      "expected_verdict": "not_manufacturable",
+      "expected_violated_rules": ["JWL-001", "JWL-004", "JWL-EQ-001"],
+      "artisan_rationale": "Clearly non-manufacturable AI-hallucinated geometry: 0.30 mm shell collapses in casting, 16.5 mm unsupported filigree bridge sags, and 0.08 mm texture falls below the 0.15 mm wax printer limit."
+    },
+    {
+      "concept_id": "BM-JWL-04",
+      "name": "Twin-Guardian Relief Signet Ring",
+      "industry_cluster": "gold_jewelry",
+      "studio_id": "studio_gold_alpha",
+      "specs": {
+        "alloy": "24k_gold",
+        "wall_thickness_mm": 1.45,
+        "stone_carat": 0.0,
+        "prong_count": 0,
+        "undercut_angle_deg": 22.0,
+        "filigree_span_mm": 4.0,
+        "hallmark_area_mm2": 8.2,
+        "chasing_relief_depth_mm": 0.60,
+        "min_feature_mm": 0.30,
+        "max_dimension_mm": 26.0,
+        "requires_laser_welding": false
+      },
+      "expected_verdict": "manufacturable",
+      "expected_violated_rules": [],
+      "artisan_rationale": "Solid signet proportions with 41% chasing depth ratio and ample interior hallmark area; ready for wax treeing."
+    },
+    {
+      "concept_id": "BM-JWL-05",
+      "name": "Counterexample 2: Deep Hollow-Sphere Floating Gem Brooch",
+      "industry_cluster": "gold_jewelry",
+      "studio_id": "studio_gold_alpha",
+      "is_counterexample": true,
+      "specs": {
+        "alloy": "18k_gold",
+        "wall_thickness_mm": 0.90,
+        "stone_carat": 1.80,
+        "prong_count": 2,
+        "undercut_angle_deg": 72.0,
+        "filigree_span_mm": 6.0,
+        "hallmark_area_mm2": 5.0,
+        "chasing_relief_depth_mm": 0.75,
+        "min_feature_mm": 0.25,
+        "max_dimension_mm": 45.0,
+        "requires_laser_welding": false
+      },
+      "expected_verdict": "not_manufacturable",
+      "expected_violated_rules": ["JWL-002", "JWL-003", "JWL-006"],
+      "artisan_rationale": "Clearly non-manufacturable: 2 prongs cannot hold a 1.80 ct stone, 72 deg blind undercut traps investment plaster, and 0.75 mm chasing punches through a 0.90 mm wall."
+    },
+    {
+      "concept_id": "BM-HWD-01",
+      "name": "Ming-Style Coastal Cloud Tea Table",
+      "industry_cluster": "hardwood_furniture",
+      "studio_id": "workshop_hardwood_beta",
+      "specs": {
+        "tenon_depth_ratio": 0.65,
+        "moisture_content_pct": 10.2,
+        "overhang_cantilever_ratio": 0.18,
+        "cross_grain_carving": false,
+        "carving_relief_depth_mm": 9.0,
+        "kiln_dried": true,
+        "timber_oil_content": "high",
+        "finish_type": "natural_raw_lacquer",
+        "required_cnc_axes": 3,
+        "hand_carving_fallback": true,
+        "max_component_length_mm": 1680.0
+      },
+      "expected_verdict": "manufacturable",
+      "expected_violated_rules": [],
+      "artisan_rationale": "Classical balanced mortise-and-tenon ratio, 10.2% kiln-dried EMC, safe 0.18 overhang, and authentic natural raw lacquer finish."
+    },
+    {
+      "concept_id": "BM-HWD-02",
+      "name": "Carved Wave-Crest Scholar Chair",
+      "industry_cluster": "hardwood_furniture",
+      "studio_id": "workshop_hardwood_beta",
+      "specs": {
+        "tenon_depth_ratio": 0.42,
+        "moisture_content_pct": 10.8,
+        "overhang_cantilever_ratio": 0.16,
+        "cross_grain_carving": false,
+        "carving_relief_depth_mm": 10.0,
+        "kiln_dried": true,
+        "timber_oil_content": "high",
+        "finish_type": "water_based_poly",
+        "required_cnc_axes": 3,
+        "hand_carving_fallback": true,
+        "max_component_length_mm": 1120.0
+      },
+      "expected_verdict": "needs_revision",
+      "expected_violated_rules": ["HWD-001", "HWD-005"],
+      "artisan_rationale": "Tenon depth (0.42) should be lengthened for daily seating torque, and water-based poly will fisheye on high-oil rosewood without switching to lacquer or a shellac barrier."
+    },
+    {
+      "concept_id": "BM-HWD-03",
+      "name": "Counterexample 3: Extreme Cantilever Green-Wood Console",
+      "industry_cluster": "hardwood_furniture",
+      "studio_id": "workshop_hardwood_beta",
+      "is_counterexample": true,
+      "specs": {
+        "tenon_depth_ratio": 0.60,
+        "moisture_content_pct": 18.5,
+        "overhang_cantilever_ratio": 0.48,
+        "cross_grain_carving": false,
+        "carving_relief_depth_mm": 5.0,
+        "kiln_dried": true,
+        "timber_oil_content": "medium",
+        "finish_type": "tung_oil_wax",
+        "required_cnc_axes": 3,
+        "hand_carving_fallback": true,
+        "max_component_length_mm": 3100.0
+      },
+      "expected_verdict": "not_manufacturable",
+      "expected_violated_rules": ["HWD-002", "HWD-003", "HWD-EQ-002"],
+      "artisan_rationale": "Clearly non-manufacturable: 18.5% wet timber cracks post-milling, 0.48 unsupported wing tips over, and 3100 mm single slab exceeds the 2600 mm kiln chamber."
+    },
+    {
+      "concept_id": "BM-HWD-04",
+      "name": "Guardian Lattice Display Cabinet",
+      "industry_cluster": "hardwood_furniture",
+      "studio_id": "workshop_hardwood_beta",
+      "specs": {
+        "tenon_depth_ratio": 0.62,
+        "moisture_content_pct": 9.8,
+        "overhang_cantilever_ratio": 0.12,
+        "cross_grain_carving": false,
+        "carving_relief_depth_mm": 7.5,
+        "kiln_dried": true,
+        "timber_oil_content": "high",
+        "finish_type": "tung_oil_wax",
+        "required_cnc_axes": 3,
+        "hand_carving_fallback": true,
+        "max_component_length_mm": 2050.0
+      },
+      "expected_verdict": "manufacturable",
+      "expected_violated_rules": [],
+      "artisan_rationale": "All joinery, equilibrium moisture, and fretwork dimensions fit workshop CNC and kiln capacities cleanly."
+    },
+    {
+      "concept_id": "BM-HWD-05",
+      "name": "5-Axis Sculpted Cross-Grain Cloud Armrest",
+      "industry_cluster": "hardwood_furniture",
+      "studio_id": "workshop_hardwood_beta",
+      "specs": {
+        "tenon_depth_ratio": 0.58,
+        "moisture_content_pct": 11.0,
+        "overhang_cantilever_ratio": 0.20,
+        "cross_grain_carving": true,
+        "carving_relief_depth_mm": 8.5,
+        "kiln_dried": true,
+        "timber_oil_content": "medium",
+        "finish_type": "natural_raw_lacquer",
+        "required_cnc_axes": 5,
+        "hand_carving_fallback": true,
+        "max_component_length_mm": 980.0
+      },
+      "expected_verdict": "needs_revision",
+      "expected_violated_rules": ["HWD-004", "HWD-EQ-001"],
+      "artisan_rationale": "Cross-grain scroll at 8.5 mm risks chip-out and requires re-orientation; 5-axis undercut exceeds the workshop's 3-axis CNC and must route to master hand-carving."
+    }
+  ]
+}
